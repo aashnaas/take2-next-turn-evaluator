@@ -37,7 +37,7 @@ Both limits were hit during the first test runs (429 `RESOURCE_EXHAUSTED`). At 2
 
 **What happened.** Every request uses the model ID `gemini-3.5-flash`, but the quota errors name the model as **`gemini-3.6-flash`**. Google appears to route the 3.5 Flash name to 3.6 Flash, at least for quota purposes.
 
-**Status: confirmed (2026-11-27).** Every generation now records the `model_version` the API reports in its response. All 10 successful Gemini responses in the first v1 batch run reported `model_version: gemini-3.6-flash` for requests made with `model="gemini-3.5-flash"`. _TODO: update the count after the final runs._
+**Status: confirmed (2026-11-27).** Every generation now records the `model_version` the API reports in its response. All 10 successful Gemini responses in the first v1 batch run reported `model_version: gemini-3.6-flash` for requests made with `model="gemini-3.5-flash"`. Across every saved evaluation run (re-scores excluded), all 885 Gemini responses reported `gemini-3.6-flash`.
 
 **Effect on results.** The "Gemini 3.5 Flash" results in the model comparison are really Gemini 3.6 Flash results, and the report should say so. We can't pin the older version through this model ID. Model versions are recorded per call in `runs/*.json`, so the claim can be checked.
 

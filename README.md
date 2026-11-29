@@ -7,14 +7,13 @@ Built for the Take2 Forward Deployed Engineer take-home. The scenario: **Riley**
 - **Hosted app:** https://take2-next-turn-evaluator.streamlit.app/ (password protected, because every run uses the author's paid API keys; the password is in the submission email)
 - **Written report:** [`REPORT.pdf`](REPORT.pdf): initial and final call prompts, evaluation method, iteration log, model analysis and recommendation
 
-
 ## Quick start (one command)
 
-Requires Python 3.10+.
+Requires Python 3.11+. `run.sh` finds one automatically (macOS's built-in `python3` is 3.9, which is too old); if none is installed, run `brew install python@3.12`.
 
 ```bash
-git clone <repo-url> && cd take2-next-turn-evaluator
-
+git clone https://github.com/aashnaas/take2-next-turn-evaluator.git
+cd take2-next-turn-evaluator
 ./run.sh
 ```
 
