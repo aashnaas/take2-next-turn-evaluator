@@ -91,7 +91,7 @@ Tuning cases, word limit 60: Gemini 53/55 (96%), Mini 43/55 (78%). Report: `docs
 
 **Decision.** v6.2. On a voice call, being asked about something you have just explained is more annoying, and more likely to make a candidate feel unheard, than a plain "thanks for letting me know". A generic acknowledgment costs a little warmth; over-probing costs a turn and the candidate's patience. Mini's pass rate is slightly lower on v6.2 (43 vs 45 of 55), but the failures it keeps are the less harmful kind.
 
-_Entries for the intermediate versions (v2.1 to v6.1) still to be written._
+_The intermediate versions (v2.1 to v6.1), with exact prompt changes, before/after quotes and regression checks, are covered step by step in section 4 of [`REPORT.pdf`](../REPORT.pdf)._
 
 ---
 
