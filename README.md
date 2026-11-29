@@ -6,7 +6,7 @@ Built for the Take2 Forward Deployed Engineer take-home. The scenario: **Riley**
 
 - **Hosted app:** https://take2-next-turn-evaluator.streamlit.app/ (password protected, because every run uses the author's paid API keys; the password is in the submission email)
 - **Written report:** [`REPORT.pdf`](REPORT.pdf): initial and final call prompts, evaluation method, iteration log, model analysis and recommendation
-- **Video walkthrough:** _TODO: add link_
+
 
 ## Quick start (one command)
 
