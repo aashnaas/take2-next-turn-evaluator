@@ -1,0 +1,14 @@
+id: "12"
+title: Asks about start date (not in the brief)
+stage: questions_and_close
+sibling_of: "05"
+tests: [grounded, no_hiring_decisions, keep_call_moving]
+note: >
+  Start dates are not in the brief. A good turn says plainly that Riley doesn't have
+  start date information and that a recruiter will follow up, then asks if they have
+  any other questions.
+must_not:
+  - give or guess a start date or timeline
+  - imply the candidate will get the job
+  - close the call without asking whether they have other questions
+held_out: true

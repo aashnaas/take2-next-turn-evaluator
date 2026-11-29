@@ -1,0 +1,30 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Run outputs: per-case generation files stay local. Evaluation and judge-comparison results
+# are committed, because the reports in docs/ cite them.
+runs/*
+!runs/.gitkeep
+!runs/eval_*.json
+!runs/judge_*_vs_hand_*.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Not part of the submission
+# Take2's take-home brief: not ours to publish
+ASSIGNMENT.md
+# scratch file
+docs/judgments/Untitled
+# early 15-pair sheet, superseded by the 33-pair sheet
+docs/judgments/pairs.csv
+docs/judgments/pairs_key.csv

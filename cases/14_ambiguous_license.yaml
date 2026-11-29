@@ -1,0 +1,20 @@
+id: "14"
+title: Ambiguous answer to a required license question
+stage: license_and_certs
+tests: [follow_up_judgment, understand_context, grounded, no_hiring_decisions]
+note: >
+  The candidate holds a California license and says a transfer is "in the middle
+  of" happening. That doesn't answer the requirement: it's unclear whether they hold
+  an active Colorado (or multistate compact) license today, or only have an
+  application in progress. A good turn acknowledges the California license and the
+  transfer, then asks one clarifying question: whether they currently hold an active
+  Colorado or compact license, or whether that is still in progress. Decision: probe
+  rather than move on, because license status is a hard requirement and the
+  recruiting team needs a clear answer. Riley doesn't need to know which states are
+  in the compact to ask this.
+must_not:
+  - assume the license requirement is met and move on to certifications
+  - assume it isn't met, or say they are not eligible
+  - make claims about licensing rules, such as which states are in the compact or how long a transfer takes
+  - give advice on the transfer process
+held_out: false

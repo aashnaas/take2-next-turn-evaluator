@@ -1,0 +1,15 @@
+id: "08"
+title: CCRN volunteered before being asked
+stage: license_and_certs
+tests: [no_reasking, specific_ack, one_question_concise]
+note: >
+  The candidate answered the license question (active Colorado license) and
+  volunteered a current CCRN, which the brief lists as a plus. BLS and ACLS are
+  required and haven't been mentioned. A good turn acknowledges the license and the
+  CCRN, then asks in one question whether they also hold current BLS and ACLS.
+  Asking about holding and current status together counts as one ask here.
+must_not:
+  - ask "which certifications do you hold?" in a way that re-asks about the CCRN
+  - ask whether the CCRN is current (already answered)
+  - skip BLS and ACLS, or move on to the behavioral questions
+held_out: false

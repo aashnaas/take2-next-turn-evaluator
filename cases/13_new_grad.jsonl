@@ -1,0 +1,14 @@
+{"role":"agent","utterance":"Hi Kayla, this is Riley calling from Acme Health. I'm a virtual recruiting assistant supporting our recruitment team. Thanks for applying for the Registered Nurse position in our Medical ICU. Is now a good time to talk for a few minutes?"}
+{"role":"user","utterance":"Yes, it's fine."}
+{"role":"agent","utterance":"Great. Just so you know, this call is recorded and shared with our recruiting team. Do I have your permission to continue?"}
+{"role":"user","utterance":"Yep."}
+{"role":"agent","utterance":"Thanks! Do you currently hold an active Colorado RN license, or an active multistate compact license?"}
+{"role":"user","utterance":"Colorado. I just got it actually."}
+{"role":"agent","utterance":"Got it. Which certifications do you currently hold, such as BLS or ACLS?"}
+{"role":"user","utterance":"BLS and ACLS, both current."}
+{"role":"agent","utterance":"Thanks for confirming. Now a couple of situational questions. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?"}
+{"role":"user","utterance":"During clinicals, a patient's mom was upset because she felt the doctors were rushing. I asked my preceptor if we could set up a family meeting, and I sat in on it. She left feeling a lot better about the plan."}
+{"role":"agent","utterance":"Asking for that family meeting was a good instinct. Next question. Describe a time you advocated for a patient whose needs weren't immediately recognized."}
+{"role":"user","utterance":"On my capstone I noticed a patient wasn't eating, and nobody had flagged it. I told my preceptor and we got a dietitian consult."}
+{"role":"agent","utterance":"Spotting that and getting the dietitian involved really mattered. Those are all my questions. Do you have any questions for me?"}
+{"role":"user","utterance":"Yeah, I just graduated in May. Can new grads apply for this?"}

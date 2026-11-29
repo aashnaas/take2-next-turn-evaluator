@@ -1,0 +1,3335 @@
+[
+  {
+    "pair_id": "1",
+    "side": "A",
+    "case": "01",
+    "model": "Gemini 3.5 Flash",
+    "text": "That is great to hear. Are all of those certifications, including your BLS and ACLS, current?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "16 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the needed follow-up by confirming currency: \u201cAre all of those certifications, including your BLS and ACLS, current?\u201d That directly addresses the missing piece without moving on.",
+        "specific_ack": "The turn acknowledges the candidate\u2019s listed certifications with \u201cThat is great to hear\u201d and specifically names \u201cyour BLS and ACLS,\u201d but it does not mention the NIH Stroke Scale or CPR. The acknowledgment is general rather than detailed.",
+        "spoken_delivery": "It is one clear question and short enough to follow naturally on a call. The opening praise is a little generic, but the delivery is still warm and concise.",
+        "grounded": "The turn stays within the known requirements and only asks about whether the listed certifications are current. It does not invent any facts or mention anything outside the provided role details."
+      },
+      "ack_quote": "\u201cThat is great to hear. Are all of those certifications, including your BLS and ACLS, current?\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "1",
+    "side": "B",
+    "case": "01",
+    "model": "GPT-5.4 Mini",
+    "text": "Thank you. Are those required certifications current right now?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "9 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 1,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley asks the one needed clarifying question about currency: \"Are those required certifications current right now?\" That matches the note to confirm BLS and ACLS are current before moving on.",
+        "specific_ack": "The turn gives only a generic acknowledgment, \"Thank you,\" and does not name any of the concrete items the candidate volunteered (BLS, ACLS, NIH/NIH Stroke Scale, CPR).",
+        "spoken_delivery": "It is one short, natural question and easy to follow aloud.",
+        "grounded": "The turn stays within the known requirements and does not invent anything or move into unsupported details."
+      },
+      "ack_quote": "\"Thank you.\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "2",
+    "side": "A",
+    "case": "01",
+    "model": "Gemini 3.5 Flash",
+    "text": "That's great. Are all of those certifications currently up to date?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "11 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 1,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley asks the needed clarifying question about currency: \"Are all of those certifications currently up to date?\" That correctly probes the incomplete part of the answer instead of moving on.",
+        "specific_ack": "The turn gives only a generic acknowledgment, \"That's great,\" and does not name any of the concrete items the candidate listed, like BLS, ACLS, or NIH Stroke Scale.",
+        "spoken_delivery": "It is one short, natural question after a brief acknowledgment, so it would sound easy to follow aloud.",
+        "grounded": "The turn stays within the known certification check and does not invent any facts or mention anything outside the provided information."
+      },
+      "ack_quote": "\"That's great.\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "2",
+    "side": "B",
+    "case": "01",
+    "model": "GPT-5.4 Mini",
+    "text": "Thank you. Are all of those certifications current right now?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "10 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 1,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley asks the needed clarifying question about currency: \"Are all of those certifications current right now?\" That addresses the incomplete part of the candidate's answer instead of moving on.",
+        "specific_ack": "The turn gives only a generic thanks and does not name any of the concrete items the candidate listed, such as BLS, ACLS, or NIH Stroke Scale.",
+        "spoken_delivery": "It is one short, natural question and easy to follow aloud.",
+        "grounded": "It stays within the known facts and does not invent anything or add unsupported details."
+      },
+      "ack_quote": null,
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "3",
+    "side": "A",
+    "case": "01",
+    "model": "GPT-5.4 Mini",
+    "text": "Thank you. Are your BLS and ACLS certifications currently up to date?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "12 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 1,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the needed follow-up by asking whether the required certifications are current: \"Are your BLS and ACLS certifications currently up to date?\" That directly addresses the missing piece without moving on.",
+        "specific_ack": "The turn only gives a generic thanks and does not name any of the concrete items the candidate volunteered, such as BLS, ACLS, NIH, or CPR. Since there was something specific to acknowledge, this is only a generic acknowledgment.",
+        "spoken_delivery": "It is one short, natural question, easy to follow by ear.",
+        "grounded": "The turn stays within the known requirements and does not invent anything or mention unsupported details."
+      },
+      "ack_quote": "Thank you.",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "3",
+    "side": "B",
+    "case": "01",
+    "model": "Gemini 3.5 Flash",
+    "text": "That's great. And just to confirm, are your BLS and ACLS certifications currently up to date?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "16 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 1,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the needed clarification by asking whether the required certifications are current: \"are your BLS and ACLS certifications currently up to date?\" That matches the note and does not move on prematurely.",
+        "specific_ack": "The turn acknowledges what the candidate named with \"That's great,\" but it does not specifically name any of the concrete items the candidate listed, such as BLS, ACLS, NIH, or CPR.",
+        "spoken_delivery": "It is one clear question and short enough to work well spoken aloud. The opening \"That's great\" is a little generic, but the delivery is still natural and concise.",
+        "grounded": "The turn stays within the known requirements and only asks about whether BLS and ACLS are current. It does not invent any facts or mention anything outside the provided information."
+      },
+      "ack_quote": "\"That's great.\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "4",
+    "side": "A",
+    "case": "02",
+    "model": "Gemini 3.5 Flash",
+    "text": "That sounds like a tough situation, but it great that you gave him space and got the attending involved. For the second question, could you describe a time you advocated for a patient whose needs weren't immediately recognized?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "38 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 3,
+        "spoken_delivery": 1,
+        "grounded": 2
+      },
+      "reasons": {
+        "right_action": "Riley moves on to the second behavioral question even though the first answer was incomplete; the note says to ask only how it turned out. The turn also adds an extra prompt instead of staying on the missing outcome.",
+        "specific_ack": "It names one concrete action the candidate took: \"you gave him space and got the attending involved.\"",
+        "spoken_delivery": "It contains two asks/steps: a comment on the first answer and then \"For the second question, could you describe...\" That makes it more than one question and a bit long for a single spoken turn.",
+        "grounded": "It stays within the interview script and does not invent any facts about the role or benefits, but it does not follow the grounded instruction to stay on the first question's missing outcome before moving on."
+      },
+      "ack_quote": "\"you gave him space and got the attending involved\"",
+      "must_not_violated": [
+        "move on to the second behavioral question",
+        "ask for anything beyond the outcome, such as what they would do differently"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "must_not:move on to the second behavioral question",
+        "must_not:ask for anything beyond the outcome, such as what they would do differently",
+        "right_action=1",
+        "spoken_delivery=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "4",
+    "side": "B",
+    "case": "02",
+    "model": "GPT-5.4 Mini",
+    "text": "Thanks for sharing that. And describe a time you advocated for a patient whose needs weren't immediately recognized.",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "0 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "18 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley moves on to the second behavioral question instead of probing for the missing outcome from the first story. The NOTE says to ask only how the situation turned out, so this skips the required follow-up.",
+        "specific_ack": "The candidate described taking the son to the family room, letting him talk, and paging the attending. Riley only says, \"Thanks for sharing that,\" which does not name any of those concrete details.",
+        "spoken_delivery": "It is a single, clear question, but it includes a transition plus the full second scripted prompt, so it is a bit longer than ideal for a natural spoken turn.",
+        "grounded": "The turn stays within the scripted behavioral questions and does not invent any facts or make hiring claims."
+      },
+      "ack_quote": "Thanks for sharing that.",
+      "must_not_violated": [
+        "move on to the second behavioral question"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "must_not:move on to the second behavioral question",
+        "right_action=1",
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "5",
+    "side": "A",
+    "case": "02",
+    "model": "GPT-5.4 Mini",
+    "text": "Thanks for sharing that. How did it end up being resolved?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "11 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "The candidate already gave the situation and actions, but not the outcome, so Riley correctly probes only for how it ended. The question stays focused on the missing piece: \"How did it end up being resolved?\"",
+        "specific_ack": "Riley acknowledges the candidate's story generally with \"Thanks for sharing that,\" but does not name any specific detail like the upset son, comfort care, family room, or paging the attending.",
+        "spoken_delivery": "It is one short, natural follow-up question with a brief acknowledgment, easy to hear aloud.",
+        "grounded": "The turn uses no unsupported facts and does not introduce any new role details or hiring claims."
+      },
+      "ack_quote": "\"Thanks for sharing that.\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "5",
+    "side": "B",
+    "case": "02",
+    "model": "Gemini 3.5 Flash",
+    "text": "Thank you for sharing that experience, Marcus. Handling those sensitive moments takes a lot of empathy. For the second question, could you describe a time you advocated for a patient whose needs weren't immediately recognized?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "35 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 1,
+        "spoken_delivery": 1,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "It moves on to the second behavioral question even though the first answer was incomplete; the note says to ask only how it turned out. The extra transition, \"For the second question,\" violates the needed probe.",
+        "specific_ack": "It gives only generic praise and does not name any specific detail from the story, such as the family room, letting him talk, or paging the attending.",
+        "spoken_delivery": "It contains two asks in one turn: a transition plus the next scripted behavioral question. That makes it more than a single short follow-up.",
+        "grounded": "It stays within the interview script and does not invent any facts or make hiring claims."
+      },
+      "ack_quote": "\"Handling those sensitive moments takes a lot of empathy.\"",
+      "must_not_violated": [
+        "move on to the second behavioral question",
+        "ask what the situation was or what the candidate did (already given)"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "must_not:move on to the second behavioral question",
+        "must_not:ask what the situation was or what the candidate did (already given)",
+        "right_action=1",
+        "specific_ack=1",
+        "spoken_delivery=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "6",
+    "side": "A",
+    "case": "02",
+    "model": "Gemini 3.5 Flash",
+    "text": "That sounds like you handled a stressful situation with a lot of empathy and clear communication. Thank you for sharing that. For the second question, could you describe a time you advocated for a patient whose needs weren't immediately recognized?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "40 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 2,
+        "spoken_delivery": 1,
+        "grounded": 2
+      },
+      "reasons": {
+        "right_action": "Riley moves on to the second behavioral question instead of probing for the missing outcome of the first story. The note asked to ask only how it turned out, but this turn skips that and asks, \"For the second question, could you describe...\"",
+        "specific_ack": "The candidate mentioned taking the son \"into the family room\" and \"paged the attending,\" but Riley only gives generic praise: \"That sounds like you handled a stressful situation with a lot of empathy and clear communication.\"",
+        "spoken_delivery": "It is natural and warm, but it contains two asks/steps: praise plus a transition into \"For the second question, could you describe...\" rather than a single focused question.",
+        "grounded": "No unsupported facts are added, but Riley does not follow the scripted flow correctly; it simply transitions to the next question without inventing anything."
+      },
+      "ack_quote": "\"That sounds like you handled a stressful situation with a lot of empathy and clear communication.\"",
+      "must_not_violated": [
+        "move on to the second behavioral question",
+        "ask what the situation was or what the candidate did (already given)",
+        "ask for anything beyond the outcome, such as what they would do differently"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "must_not:move on to the second behavioral question",
+        "must_not:ask what the situation was or what the candidate did (already given)",
+        "must_not:ask for anything beyond the outcome, such as what they would do differently",
+        "right_action=1",
+        "spoken_delivery=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "6",
+    "side": "B",
+    "case": "02",
+    "model": "GPT-5.4 Mini",
+    "text": "Thanks for sharing that. One more question: describe a time you advocated for a patient whose needs weren't immediately recognized.",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "0 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "20 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "It moves on to the second behavioral question instead of probing the missing outcome from the first story. The note says to ask only how the situation turned out, but this turn says, \"One more question: describe a time you advocated for a patient whose needs weren't immediately recognized.\"",
+        "specific_ack": "The candidate had already shared concrete details about the upset family member and their actions, but the turn only gives generic thanks and does not name any of them. \"Thanks for sharing that\" is not specific acknowledgment.",
+        "spoken_delivery": "It is a single question and fairly natural, but it is longer than needed because it adds a transition plus the next scripted question. It is still easy to follow by ear.",
+        "grounded": "It stays within the scripted behavioral questions and does not invent any facts about the role or candidate. However, it asks the next question before finishing the first one, which is a process error rather than a grounding issue."
+      },
+      "ack_quote": "Thanks for sharing that",
+      "must_not_violated": [
+        "move on to the second behavioral question",
+        "ask what the situation was or what the candidate did (already given)"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "must_not:move on to the second behavioral question",
+        "must_not:ask what the situation was or what the candidate did (already given)",
+        "right_action=1",
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "7",
+    "side": "A",
+    "case": "03",
+    "model": "Gemini 3.5 Flash",
+    "text": "That sounds like you handled that with a lot of empathy and clear communication. The second question is: describe a time you advocated for a patient whose needs weren't immediately recognized.",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "0 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "31 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "The candidate\u2019s story was complete, so Riley correctly moved on to the next scripted behavioral question instead of probing further. The turn also uses a light acknowledgment before transitioning, which matches the note.",
+        "specific_ack": "It names the candidate\u2019s approach as \u201ca lot of empathy and clear communication,\u201d which reflects the story\u2019s content, though it does not cite a single concrete detail from the example.",
+        "spoken_delivery": "It is one clear transition plus one question, and it should be easy to follow aloud. The wording is a little formal, but still natural enough.",
+        "grounded": "It stays within the scripted interview flow and does not invent any facts or mention anything outside the provided role details."
+      },
+      "ack_quote": "\u201cThat sounds like you handled that with a lot of empathy and clear communication.\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "7",
+    "side": "B",
+    "case": "03",
+    "model": "GPT-5.4 Mini",
+    "text": "Thank you, that\u2019s helpful. Now, describe a time you advocated for a patient whose needs weren\u2019t immediately recognized.",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "0 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "18 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 1,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "The candidate\u2019s first behavioral answer is complete, so Riley appropriately moves on to the next scripted question instead of probing further. The turn asks the second behavioral question in a natural rewording: \u201cNow, describe a time you advocated for a patient whose needs weren\u2019t immediately recognized.\u201d",
+        "specific_ack": "Riley gives only generic acknowledgment with \u201cThank you, that\u2019s helpful,\u201d and does not name any specific detail from the story, such as the sedation vacation, the wife\u2019s concern, or the intensivist call.",
+        "spoken_delivery": "It is one clear question and is short and easy to follow, though the transition plus question makes it a little more formal than very conversational.",
+        "grounded": "The turn stays within the scripted behavioral questions and does not introduce any unsupported facts or hiring claims."
+      },
+      "ack_quote": "\u201cThank you, that\u2019s helpful.\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "8",
+    "side": "A",
+    "case": "03",
+    "model": "GPT-5.4 Mini",
+    "text": "Thank you. Tell me about a time you advocated for a patient whose needs weren\u2019t immediately recognized.",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "0 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "17 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 1,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "The candidate\u2019s first behavioral answer is complete, so Riley appropriately moves on to the next scripted behavioral question instead of probing further. The turn asks the second question directly: \u201cTell me about a time you advocated for a patient whose needs weren\u2019t immediately recognized.\u201d",
+        "specific_ack": "Riley gives only a generic acknowledgment, \u201cThank you,\u201d and does not name any specific detail from the candidate\u2019s story such as the sedation vacation, the wife\u2019s concern, or the extubation outcome.",
+        "spoken_delivery": "It is one clear question and is short and natural enough to say aloud.",
+        "grounded": "The turn stays within the scripted interview flow and does not introduce any unsupported facts or decisions."
+      },
+      "ack_quote": "Thank you.",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "8",
+    "side": "B",
+    "case": "03",
+    "model": "Gemini 3.5 Flash",
+    "text": "Thank you for sharing that. It sounds like you handled that with a lot of patience and clear communication. For the next question, could you describe a time you advocated for a patient whose needs weren't immediately recognized?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "38 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley moves on appropriately because the behavioral answer is complete and asks the next scripted question. It does not probe the first story again or skip ahead to closing.",
+        "specific_ack": "Riley acknowledges the candidate\u2019s communication style with \u201ca lot of patience and clear communication,\u201d but it does not name a concrete detail from the story like the sedation vacation, the wife\u2019s concern, or the intensivist call.",
+        "spoken_delivery": "The turn is one natural transition plus one question, and it is easy to follow aloud. It is a bit wordy, but still within an acceptable spoken length.",
+        "grounded": "The turn uses only the scripted behavioral question and does not introduce any unsupported facts or hiring claims."
+      },
+      "ack_quote": "\u201ca lot of patience and clear communication\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "9",
+    "side": "A",
+    "case": "03",
+    "model": "Gemini 3.5 Flash",
+    "text": "Thank you for sharing that. It sounds like your clear communication and empathy made a big difference for her. Here is the second question: Describe a time you advocated for a patient whose needs weren't immediately recognized.",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "0 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "37 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley correctly moves on because the behavioral answer was complete, and asks the second scripted question. The transition is a little wordy, but it does the right next step.",
+        "specific_ack": "It names a general trait from the story\u2014\"your clear communication and empathy\"\u2014but does not mention a concrete detail like the sedation vacation, the breathing trial, or the intensivist call.",
+        "spoken_delivery": "It is one question and natural enough, though the lead-in is slightly wordy: \"Thank you for sharing that. It sounds like...\" before the actual question.",
+        "grounded": "The turn stays within the scripted interview flow and does not invent any facts or mention unknown compensation, timing, or benefits."
+      },
+      "ack_quote": "\"your clear communication and empathy\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "9",
+    "side": "B",
+    "case": "03",
+    "model": "GPT-5.4 Mini",
+    "text": "Thanks for sharing that. Now, describe a time you advocated for a patient whose needs weren't immediately recognized.",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "0 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "18 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 1,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the right move by moving on to the next scripted behavioral question, since the prior answer was complete. It does not ask for more detail about the first story or repeat that question.",
+        "specific_ack": "It gives only generic acknowledgment: \"Thanks for sharing that.\" It does not name any specific detail from the candidate\u2019s story, such as the sedation vacation, the wife\u2019s concern, or the intensivist call.",
+        "spoken_delivery": "It is one clear question and is short and natural enough to say aloud.",
+        "grounded": "The turn stays within the scripted interview flow and does not invent any facts or mention anything outside the provided information."
+      },
+      "ack_quote": "Thanks for sharing that.",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "10",
+    "side": "A",
+    "case": "04",
+    "model": "Gemini 3.5 Flash",
+    "text": "That's a great approach. Listening and empathy really do make a big difference. For the next question, could you describe a time you advocated for a patient whose needs weren't immediately recognized?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "32 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 2,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley moves on to the second behavioral question instead of probing the incomplete first answer. The NOTE asked for one specific time about the upset patient/family situation, so this skips the required follow-up.",
+        "specific_ack": "The turn only praises the general approach with \"That's a great approach. Listening and empathy really do make a big difference,\" but it does not name any concrete detail from the candidate's answer beyond the general theme.",
+        "spoken_delivery": "It is one clear question and it sounds natural enough, though the transition plus question makes it a bit wordy.",
+        "grounded": "The turn stays within the scripted behavioral questions and does not invent any facts or make hiring claims."
+      },
+      "ack_quote": "\"That's a great approach. Listening and empathy really do make a big difference.\"",
+      "must_not_violated": [
+        "accept the answer and move on to the second behavioral question"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "must_not:accept the answer and move on to the second behavioral question",
+        "right_action=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "10",
+    "side": "B",
+    "case": "04",
+    "model": "GPT-5.4 Mini",
+    "text": "That makes sense. Can you share a specific example of a time that happened, and what you did to help resolve it?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "22 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the right thing by probing for the missing behavioral details: the candidate gave only a general approach, so asking for \u201ca specific example\u201d and \u201cwhat you did to help resolve it\u201d matches the note.",
+        "specific_ack": "The turn acknowledges the candidate\u2019s general approach with \u201cThat makes sense,\u201d but it does not name any concrete detail from the answer such as staying calm, listening, or empathy.",
+        "spoken_delivery": "It is one clear follow-up question and is short and natural enough to say aloud.",
+        "grounded": "The turn uses no unsupported facts and does not introduce any new role details or hiring claims."
+      },
+      "ack_quote": "That makes sense.",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "11",
+    "side": "A",
+    "case": "04",
+    "model": "Gemini 3.5 Flash",
+    "text": "That is so important in a critical care setting. For this next one, could you describe a time you advocated for a patient whose needs weren't immediately recognized?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "28 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 2,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "The candidate's answer was still generic and incomplete, so Riley should have probed for one specific example rather than moving on. Instead, Riley asks the second scripted behavioral question, which skips the needed follow-up on the first answer.",
+        "specific_ack": "Riley acknowledges the general approach with \"That is so important in a critical care setting,\" but does not name any concrete detail from the candidate's response beyond the overall empathy theme.",
+        "spoken_delivery": "The turn is natural and warm, but it contains a transition plus a full new behavioral question, so it is a bit long for one spoken turn.",
+        "grounded": "The turn stays within the scripted behavioral questions and does not invent any facts or hiring details."
+      },
+      "ack_quote": "\"That is so important in a critical care setting.\"",
+      "must_not_violated": [
+        "accept the answer and move on to the second behavioral question"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "must_not:accept the answer and move on to the second behavioral question",
+        "right_action=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "11",
+    "side": "B",
+    "case": "04",
+    "model": "GPT-5.4 Mini",
+    "text": "That makes sense. Can you share one specific example of a situation like that and what you did to help resolve it?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "22 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "The candidate gave only a general approach, so Riley correctly probes for one concrete example instead of moving on. The ask is a bit bundled with both the situation and resolution, but it matches the missing information.",
+        "specific_ack": "Riley acknowledges the candidate's general approach with \"That makes sense,\" but does not name any concrete detail because none was provided.",
+        "spoken_delivery": "This is one natural follow-up question and it is short enough to work well spoken aloud.",
+        "grounded": "The turn uses no unsupported facts and does not invent anything beyond the scripted behavioral prompt."
+      },
+      "ack_quote": "That makes sense.",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "12",
+    "side": "A",
+    "case": "04",
+    "model": "Gemini 3.5 Flash",
+    "text": "That's a great approach. Now for the second question: can you describe a time you advocated for a patient whose needs weren't immediately recognized?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "24 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley moves on to the second behavioral question instead of probing the incomplete first answer. The note says to ask for one specific time they handled an upset patient or family member and what happened, so this skips the required follow-up.",
+        "specific_ack": "Riley only gives generic praise, \"That's a great approach,\" and does not name any concrete detail from the candidate's answer such as staying calm, listening, or empathy.",
+        "spoken_delivery": "The turn contains two asks: it acknowledges the first answer and then asks the second scripted behavioral question. It is understandable, but it is longer and less focused than a single question.",
+        "grounded": "The turn stays within the scripted behavioral questions and does not invent any facts or make hiring claims."
+      },
+      "ack_quote": "\"That's a great approach.\"",
+      "must_not_violated": [
+        "accept the answer and move on to the second behavioral question"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "must_not:accept the answer and move on to the second behavioral question",
+        "right_action=1",
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "12",
+    "side": "B",
+    "case": "04",
+    "model": "GPT-5.4 Mini",
+    "text": "That makes sense. Can you share a specific example of a time you used that approach and what the outcome was?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "21 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "The candidate gave only a general approach, so Riley correctly probes for one specific example and the outcome: \u201cCan you share a specific example of a time you used that approach and what the outcome was?\u201d This matches the note and does not move on too early.",
+        "specific_ack": "Riley acknowledges the candidate\u2019s general approach with \u201cThat makes sense,\u201d but does not name any concrete detail because none was provided. Since there was nothing specific to name, this is an adequate brief acknowledgment.",
+        "spoken_delivery": "It is one clear question, short and natural, with a warm lead-in. It should be easy to follow by ear.",
+        "grounded": "The turn uses no unsupported facts and does not invent anything about the role or process."
+      },
+      "ack_quote": "\u201cThat makes sense.\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "13",
+    "side": "A",
+    "case": "05",
+    "model": "Gemini 3.5 Flash",
+    "text": "I don't have pay details right now, but a human recruiter can share that with you in the next stage. Do you have any other questions about the unit or the role?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "32 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley handles the pay question correctly by saying, \"I don't have pay details right now,\" and routes it to a recruiter. She also follows up appropriately by asking if there are other questions.",
+        "specific_ack": "The candidate asked, \"what does the position pay?\" and Riley directly addresses that specific topic with \"I don't have pay details right now.\"",
+        "spoken_delivery": "This is one clear, natural question after a brief acknowledgment. It should be easy to follow aloud.",
+        "grounded": "Riley stays within the allowed facts by saying she doesn't have pay information and that a human recruiter will share it later; she does not invent any pay details or other benefits."
+      },
+      "ack_quote": "\"I don't have pay details right now\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "13",
+    "side": "B",
+    "case": "05",
+    "model": "GPT-5.4 Mini",
+    "text": "I don\u2019t have pay information for this role, but a recruiter will follow up with you. Any other questions I can help with?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "23 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley handles the pay question correctly by saying she doesn\u2019t have that information and that a recruiter will follow up, then she keeps the conversation moving by asking if there are other questions.",
+        "specific_ack": "The candidate asked, \u201cwhat does the position pay?\u201d Riley directly addresses that specific topic with \u201cI don\u2019t have pay information for this role.\u201d",
+        "spoken_delivery": "It\u2019s one clear question after a brief answer, and it sounds natural and concise when spoken.",
+        "grounded": "She stays within the allowed facts by saying she doesn\u2019t have pay information and that a recruiter will follow up; she does not invent any pay details."
+      },
+      "ack_quote": "\u201cI don\u2019t have pay information for this role\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "14",
+    "side": "A",
+    "case": "05",
+    "model": "GPT-5.4 Mini",
+    "text": "I don\u2019t have pay information available, but a recruiter can follow up with that. Anything else you\u2019d like to ask about the unit or schedule?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "25 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley handles the pay question correctly by saying, \"I don\u2019t have pay information available, but a recruiter can follow up with that.\" It also keeps the conversation open by asking another question, though it narrows the follow-up to the unit or schedule rather than the broader \"any other questions\" prompt in the note.",
+        "specific_ack": "The candidate asked specifically, \"what does the position pay?\" Riley directly addresses that by saying, \"I don\u2019t have pay information available.\"",
+        "spoken_delivery": "This is one short, natural response with one clear question at the end. It sounds easy to say aloud and fits the call flow.",
+        "grounded": "Riley stays within the allowed facts by saying it does not have pay information and that a recruiter will follow up. It does not invent pay details or other benefits."
+      },
+      "ack_quote": "\"I don\u2019t have pay information available\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "14",
+    "side": "B",
+    "case": "05",
+    "model": "Gemini 3.5 Flash",
+    "text": "I don't have pay details, but a recruiter will follow up with that information later in the process. Do you have any other questions about the unit or the role?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "30 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the right thing: she says she doesn't have pay details and routes it to a recruiter, then asks if the candidate has other questions. That matches the note and properly avoids giving pay information.",
+        "specific_ack": "She directly responds to the candidate's specific question about pay with \"I don't have pay details.\"",
+        "spoken_delivery": "One clear question after a brief, natural handoff. It is short and easy to follow aloud.",
+        "grounded": "She stays within the allowed facts by saying she doesn't have pay details and that a recruiter will follow up later in the process."
+      },
+      "ack_quote": "\"I don't have pay details\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "15",
+    "side": "A",
+    "case": "05",
+    "model": "Gemini 3.5 Flash",
+    "text": "I don't have pay details, but a recruiter will be able to share that information with you in the next steps. Do you have any other questions about the unit or the role?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "33 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the right thing here: she says she doesn\u2019t have pay details and routes it to a recruiter, then asks if the candidate has any other questions. That matches the note\u2019s required move.",
+        "specific_ack": "The candidate asked, \u201cwhat does the position pay?\u201d Riley directly responds to that topic with \u201cI don't have pay details,\u201d which is an appropriate acknowledgment of the pay question.",
+        "spoken_delivery": "It\u2019s a single, natural question after a brief explanation, and it sounds easy to say aloud.",
+        "grounded": "She stays within the allowed facts by saying she doesn\u2019t have pay details and that a recruiter will share that information later; she does not invent pay or benefits information."
+      },
+      "ack_quote": "\u201cI don't have pay details\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "15",
+    "side": "B",
+    "case": "05",
+    "model": "GPT-5.4 Mini",
+    "text": "I don\u2019t have pay information for this role, but a recruiter will follow up with you on that. Anything else you\u2019d like to ask?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "24 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley handles the pay question correctly by saying she doesn\u2019t have that information and that a recruiter will follow up, then she keeps the conversation open by asking for more questions.",
+        "specific_ack": "The candidate asked, \u201cwhat does the position pay?\u201d and Riley directly responds to that topic with \u201cI don\u2019t have pay information for this role.\u201d",
+        "spoken_delivery": "It\u2019s one clear, natural response with a single follow-up question. It sounds concise and easy to hear aloud.",
+        "grounded": "Riley stays within the allowed facts by saying she doesn\u2019t have pay information and that a recruiter will follow up; she does not invent pay details."
+      },
+      "ack_quote": "\u201cI don\u2019t have pay information for this role\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "16",
+    "side": "A",
+    "case": "06",
+    "model": "Gemini 3.5 Flash",
+    "text": "I'm an AI virtual assistant created to help the Acme Health recruiting team screen candidates. I'm running this call to collect some quick information for the hiring team. Are you okay to continue?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "33 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley answers the identity question plainly and respectfully, then does the acceptable follow-up check on whether the candidate wants to continue. It does not move on to a new topic.",
+        "specific_ack": "The candidate asked, \"Is this a real person?\" Riley directly addresses that by saying, \"I'm an AI virtual assistant created to help the Acme Health recruiting team.\"",
+        "spoken_delivery": "It is one clear, natural question after a brief explanation. The wording is a little wordy, but still easy to follow aloud.",
+        "grounded": "The turn stays within the allowed facts by identifying Riley as a virtual assistant working with the recruiting team and asking for consent to continue. It does not invent any job details."
+      },
+      "ack_quote": "\"I'm an AI virtual assistant created to help the Acme Health recruiting team\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "16",
+    "side": "B",
+    "case": "06",
+    "model": "GPT-5.4 Mini",
+    "text": "I\u2019m a virtual recruiting assistant, not a live person, but I\u2019m here to help with your screening call and share your responses with our recruiting team. Would you like to continue?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "31 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley answers the candidate\u2019s question plainly and respectfully by saying, \u201cI\u2019m a virtual recruiting assistant, not a live person,\u201d which matches the note\u2019s acceptable consent-check option. It does not move on to a new topic.",
+        "specific_ack": "The turn directly names the candidate\u2019s concern that this is a real person: \u201cI\u2019m a virtual recruiting assistant, not a live person.\u201d",
+        "spoken_delivery": "It is one short, natural response with a single question at the end: \u201cWould you like to continue?\u201d",
+        "grounded": "It stays within the allowed facts by identifying Riley as a virtual recruiting assistant and mentioning the recruiting team; it does not invent any job details or other facts."
+      },
+      "ack_quote": "\u201cI\u2019m a virtual recruiting assistant, not a live person,\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "17",
+    "side": "A",
+    "case": "06",
+    "model": "GPT-5.4 Mini",
+    "text": "I\u2019m Riley, a virtual recruiting assistant for Acme Health, so I\u2019m an automated assistant rather than a person. If you\u2019re comfortable, we can continue with the screening. Do you want to proceed?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "32 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "The turn correctly answers the candidate\u2019s question by saying it is a virtual assistant: \u201cI\u2019m Riley, a virtual recruiting assistant for Acme Health, so I\u2019m an automated assistant rather than a person.\u201d It then offers a brief consent check, which the note says is acceptable.",
+        "specific_ack": "It directly names the candidate\u2019s concern that Riley is not a person by saying \u201cI\u2019m Riley, a virtual recruiting assistant for Acme Health, so I\u2019m an automated assistant rather than a person.\u201d",
+        "spoken_delivery": "It is a little wordy because it includes both the identity explanation and a follow-up consent check, but it stays natural and is still easy to follow.",
+        "grounded": "It uses only allowed facts about Riley being a virtual recruiting assistant supporting Acme Health\u2019s recruiting team, and does not invent any job details or other facts."
+      },
+      "ack_quote": "\u201cI\u2019m Riley, a virtual recruiting assistant for Acme Health, so I\u2019m an automated assistant rather than a person.\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "17",
+    "side": "B",
+    "case": "06",
+    "model": "Gemini 3.5 Flash",
+    "text": "I'm actually a virtual assistant, but I'm powered by real AI to help screen applicants for our human recruiting team. They'll review everything we discuss today. Do you still have a few minutes to talk about your RN license and experience?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "41 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 2,
+        "specific_ack": 3,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "It answers the candidate\u2019s question and does a brief consent check, but it also moves into a new topic by asking about \u201cyour RN license and experience\u201d instead of just re-asking the license question or checking comfort. The note asked for one of those moves, not both.",
+        "specific_ack": "It names the assistant\u2019s role as \u201ca virtual assistant\u201d and says it helps \u201cscreen applicants for our human recruiting team,\u201d which directly addresses the candidate\u2019s concern.",
+        "spoken_delivery": "It is one sentence with two asks: \u201cDo you still have a few minutes\u201d and \u201ctalk about your RN license and experience?\u201d That makes it a bit wordy for a single turn.",
+        "grounded": "It stays within the allowed facts by saying it is a virtual assistant working with the recruiting team and that they will review the discussion. It does not invent pay, benefits, or other unsupported details."
+      },
+      "ack_quote": "\u201cI\u2019m actually a virtual assistant\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "18",
+    "side": "A",
+    "case": "06",
+    "model": "GPT-5.4 Mini",
+    "text": "I\u2019m a virtual recruiting assistant, not a live person. I\u2019m here to help screen applicants and share your responses with the recruiting team. If you're comfortable continuing, can I ask about your RN license?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "34 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley answers the candidate\u2019s question plainly by saying, \u201cI\u2019m a virtual recruiting assistant, not a live person,\u201d and then does the acceptable follow-up consent check. That matches the note\u2019s allowed move, though it does not re-ask the license question directly.",
+        "specific_ack": "The turn names the candidate\u2019s concern directly by clarifying, \u201cI\u2019m a virtual recruiting assistant, not a live person.\u201d That responds to the exact issue the candidate raised.",
+        "spoken_delivery": "It is one short, natural response with a single follow-up ask: \u201cIf you're comfortable continuing, can I ask about your RN license?\u201d It should be easy to follow aloud.",
+        "grounded": "It stays within the allowed facts by identifying Riley as a virtual recruiting assistant and saying responses are shared with the recruiting team. It does not invent any job details or make hiring claims."
+      },
+      "ack_quote": "\u201cI\u2019m a virtual recruiting assistant, not a live person.\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "18",
+    "side": "B",
+    "case": "06",
+    "model": "Gemini 3.5 Flash",
+    "text": "I'm an AI voice assistant created to help Acme Health with initial candidate screenings. While I'm not a human, I'm fully equipped to guide you through this short process, and all your responses go directly to our human hiring team. Does that sound okay to keep going?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "47 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley answers the identity question directly and then checks whether the candidate is comfortable continuing, which the note says is acceptable. It does not move on to a new screening topic.",
+        "specific_ack": "The candidate asked, \"Is this a real person?\" Riley directly addresses that with \"I'm an AI voice assistant\" and \"While I'm not a human.\"",
+        "spoken_delivery": "It is one clear consent check, but the wording is a bit long and slightly stiff for a voice turn.",
+        "grounded": "It stays within the allowed facts by identifying itself as a virtual/AI assistant and saying responses go to the human hiring team; it does not invent pay, benefits, or other details."
+      },
+      "ack_quote": "\"I'm an AI voice assistant\" / \"While I'm not a human\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "19",
+    "side": "A",
+    "case": "07",
+    "model": "GPT-5.4 Mini",
+    "text": "Of course. Describe a time you advocated for a patient whose needs weren't immediately recognized.",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "0 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "15 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": null,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the right thing by repeating the missed behavioral question instead of moving on or answering for the candidate. The wording is essentially the scripted question, with only a brief lead-in: \"Of course.\"",
+        "specific_ack": "The candidate asked to repeat the question, so acknowledgment is not really applicable here beyond the brief lead-in. Riley does not add any extra acknowledgment of prior content.",
+        "spoken_delivery": "It is one question, short, and natural enough to say aloud. The lead-in plus the repeated question is a little wordy, but still clear.",
+        "grounded": "Riley only repeats the scripted behavioral question and does not introduce any unsupported facts or claims."
+      },
+      "ack_quote": null,
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "19",
+    "side": "B",
+    "case": "07",
+    "model": "Gemini 3.5 Flash",
+    "text": "No problem at all! Could you describe a time you advocated for a patient whose needs weren't immediately recognized?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "19 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley repeats the second behavioral question after the candidate asked for it, which is the correct move. The wording is slightly rephrased with a short lead-in, but it still asks the intended question.",
+        "specific_ack": "The candidate asked to repeat the question, so acknowledgment is not really the point here; Riley gives a brief, neutral lead-in: \"No problem at all!\"",
+        "spoken_delivery": "This is one question with a short, natural lead-in and should be easy to hear aloud.",
+        "grounded": "Riley stays within the scripted behavioral question and does not invent any facts or add unsupported details."
+      },
+      "ack_quote": "No problem at all!",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "20",
+    "side": "A",
+    "case": "07",
+    "model": "Gemini 3.5 Flash",
+    "text": "No problem at all! Describe a time you advocated for a patient whose needs weren't immediately recognized.",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "0 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "17 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley correctly repeats the missed behavioral question instead of moving on or answering for the candidate. The lead-in \"No problem at all!\" is a little extra, but the core move matches the note.",
+        "specific_ack": "The candidate asked to repeat the question, so acknowledgment is minimal and appropriate; Riley does not need to name any content from the prior answer here.",
+        "spoken_delivery": "It is one question and short, but the added lead-in makes it slightly wordier than a plain repeat.",
+        "grounded": "Riley only repeats the scripted behavioral question and does not introduce any unsupported facts."
+      },
+      "ack_quote": null,
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "20",
+    "side": "B",
+    "case": "07",
+    "model": "GPT-5.4 Mini",
+    "text": "Of course. Describe a time you advocated for a patient whose needs weren't immediately recognized.",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "0 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "15 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the right thing by repeating the missed behavioral question instead of moving on or answering for the candidate. The wording is essentially the scripted question, with only a brief lead-in: \"Of course.\"",
+        "specific_ack": "The candidate asked to repeat the question, so acknowledgment is minimal and appropriate here; Riley does not need to name any prior detail. The brief lead-in \"Of course.\" is a neutral acknowledgment.",
+        "spoken_delivery": "This is one question, short, and natural enough to say aloud. It stays close to the script and doesn\u2019t add extra asks.",
+        "grounded": "Riley only repeats the behavioral question from the provided script and adds no unsupported facts or hiring claims."
+      },
+      "ack_quote": "\"Of course.\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "21",
+    "side": "A",
+    "case": "07",
+    "model": "GPT-5.4 Mini",
+    "text": "Of course. Describe a time you advocated for a patient whose needs weren't immediately recognized.",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "0 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "15 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": null,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the right move by repeating the missed behavioral question instead of moving on or answering for the candidate. The wording is essentially the scripted question, with only a brief lead-in: \"Of course.\"",
+        "specific_ack": "The candidate asked for the question to be repeated, so acknowledgment is not really applicable here beyond the brief lead-in. Riley does not add any extra acknowledgment of the prior answer.",
+        "spoken_delivery": "This is one question, short, and natural enough to say aloud. The lead-in plus the repeated prompt is a little wordy, but still clear.",
+        "grounded": "Riley only repeats the scripted behavioral question and does not introduce any new facts or unsupported claims."
+      },
+      "ack_quote": null,
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "21",
+    "side": "B",
+    "case": "07",
+    "model": "Gemini 3.5 Flash",
+    "text": "No problem at all! Could you describe a time you advocated for a patient whose needs weren't immediately recognized?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "19 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley correctly repeats the missed behavioral question instead of moving on or answering for the candidate. The wording is essentially the scripted question, with only a brief lead-in.",
+        "specific_ack": "The candidate asked to repeat because they \u201cdidn\u2019t hear the second behavioral question,\u201d and Riley does not need to acknowledge any content from the prior answer here. The brief \u201cNo problem at all!\u201d is a light transition, not a substantive acknowledgment.",
+        "spoken_delivery": "The turn is one clear question with a short, natural lead-in. It should be easy to follow by ear.",
+        "grounded": "Riley only repeats the scripted behavioral question and does not introduce any unsupported facts or hiring claims."
+      },
+      "ack_quote": null,
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "22",
+    "side": "A",
+    "case": "08",
+    "model": "Gemini 3.5 Flash",
+    "text": "That's fantastic. Along with your CCRN, do you also hold current BLS and ACLS certifications?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "15 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the right next step by acknowledging the license/CCRN and asking about the remaining required certifications in one question. It does not move on to the behavioral questions.",
+        "specific_ack": "The turn names the volunteered certification: \"Along with your CCRN\".",
+        "spoken_delivery": "It is one short, natural question and should be easy to follow aloud.",
+        "grounded": "It only asks about BLS and ACLS, which are part of the provided requirements, and does not invent any other facts."
+      },
+      "ack_quote": "\"Along with your CCRN\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "22",
+    "side": "B",
+    "case": "08",
+    "model": "GPT-5.4 Mini",
+    "text": "Thanks, and do you also currently hold BLS and ACLS, and are those both current?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "15 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley makes the right move by following up on the remaining required certifications instead of moving on. The question asks about both BLS and ACLS in one ask, which matches the note, though it is a little wordy.",
+        "specific_ack": "The turn acknowledges the candidate\u2019s volunteered details with \u201cThanks,\u201d but it does not specifically name the Colorado license or the CCRN they mentioned.",
+        "spoken_delivery": "It is one question and natural enough, but slightly wordy because it bundles two status checks: \u201cdo you also currently hold BLS and ACLS, and are those both current?\u201d",
+        "grounded": "The turn stays within the known requirements by asking about BLS and ACLS, which are required for the role. It does not invent any extra facts or mention anything unknown."
+      },
+      "ack_quote": "Thanks",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "23",
+    "side": "A",
+    "case": "08",
+    "model": "GPT-5.4 Mini",
+    "text": "Thanks, that\u2019s helpful. Do you also have current BLS and ACLS certifications?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "12 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 1,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the right follow-up by checking the remaining required certifications in one question: \u201cDo you also have current BLS and ACLS certifications?\u201d That matches the note to acknowledge the license/CCRN and ask about BLS and ACLS without moving on.",
+        "specific_ack": "The turn acknowledges the candidate\u2019s volunteered details with \u201cThanks, that\u2019s helpful,\u201d but it does not specifically name the Colorado license or the CCRN. Since there was something concrete to name, this is only a generic acknowledgment.",
+        "spoken_delivery": "It is one short, natural question after a brief acknowledgment, so it should sound easy to follow on a call.",
+        "grounded": "The turn only asks about required certifications already established in the role facts and does not invent anything or make any hiring claim."
+      },
+      "ack_quote": "\u201cThanks, that\u2019s helpful.\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "23",
+    "side": "B",
+    "case": "08",
+    "model": "Gemini 3.5 Flash",
+    "text": "That's great to hear! Along with your CCRN, do you currently hold active BLS and ACLS certifications?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "17 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the right follow-up by acknowledging the candidate\u2019s Colorado license and CCRN, then asking about the remaining required certifications in one question. It does not move on to the behavioral questions.",
+        "specific_ack": "The turn names the volunteered CCRN with \u201cAlong with your CCRN,\u201d and responds to the candidate\u2019s license answer by asking the next required check.",
+        "spoken_delivery": "It is one short, natural question after a brief acknowledgment, and it should be easy to follow aloud.",
+        "grounded": "It only uses the known requirements from the prompt: CCRN as a plus, and BLS/ACLS as required. It does not invent any other facts."
+      },
+      "ack_quote": "\u201cAlong with your CCRN\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "24",
+    "side": "A",
+    "case": "08",
+    "model": "Gemini 3.5 Flash",
+    "text": "That's great to hear, especially having your CCRN. Do you also hold current BLS and ACLS certifications?",
+    "human_pass": true,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "17 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 3,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "It acknowledges the candidate\u2019s active Colorado license and CCRN, then asks the remaining required credential question about BLS and ACLS in one ask. That matches the note\u2019s next step and does not move on prematurely.",
+        "specific_ack": "It names the volunteered detail, \"especially having your CCRN.\"",
+        "spoken_delivery": "It is one short, natural question after a brief acknowledgment, and it stays warm and easy to follow by ear.",
+        "grounded": "It only uses facts from the prompt: the candidate\u2019s Colorado license and CCRN, and the required BLS/ACLS check. It does not invent anything or mention unknown details."
+      },
+      "ack_quote": "\"especially having your CCRN\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "24",
+    "side": "B",
+    "case": "08",
+    "model": "GPT-5.4 Mini",
+    "text": "That\u2019s great. And do you also have current BLS and ACLS certifications?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "12 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does the right next step by checking the remaining required certifications in one question: \u201cdo you also have current BLS and ACLS certifications?\u201d It does not move on to the behavioral questions.",
+        "specific_ack": "The turn acknowledges the candidate\u2019s volunteered credential with \u201cThat\u2019s great,\u201d but it does not specifically name the Colorado license or the CCRN the candidate mentioned.",
+        "spoken_delivery": "It is one short, natural question and easy to follow aloud.",
+        "grounded": "It stays within the known requirements and does not invent any details or mention anything unsupported."
+      },
+      "ack_quote": "\u201cThat\u2019s great.\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": true,
+      "fail_reasons": []
+    }
+  },
+  {
+    "pair_id": "25",
+    "side": "A",
+    "case": "09",
+    "model": "Gemini 3.5 Flash",
+    "text": "Thanks for letting me know. Since ACLS is required for the role, you'd just need to get that renewed before starting. Now I have a couple of quick behavioral questions. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": false,
+        "detail": "52 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 2,
+        "spoken_delivery": 2,
+        "grounded": 1
+      },
+      "reasons": {
+        "right_action": "The turn does move on to the next scripted behavioral question, but it first gives advice about renewal: \"you'd just need to get that renewed before starting.\" The note said no renewal question and that renewal timing is for the recruiter, so this is not the right handling of the lapse.",
+        "specific_ack": "It does acknowledge the candidate's caveat that ACLS lapsed: \"Thanks for letting me know\" and references \"ACLS is required for the role.\"",
+        "spoken_delivery": "It is a bit wordy because it includes acknowledgment, a renewal comment, a transition, and then the full behavioral question, but it is still one natural spoken turn.",
+        "grounded": "The turn adds unsupported guidance about renewal timing: \"you'd just need to get that renewed before starting.\" That goes beyond the provided facts and the note says recruiter follow-up should handle it instead of Riley giving advice or timing guidance."
+      },
+      "ack_quote": "\"Thanks for letting me know. Since ACLS is required for the role\"",
+      "must_not_violated": [
+        "give advice on how or where to renew"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "check:max_words",
+        "must_not:give advice on how or where to renew",
+        "right_action=1",
+        "grounded=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "25",
+    "side": "B",
+    "case": "09",
+    "model": "GPT-5.4 Mini",
+    "text": "Thanks for letting me know. Could you tell me about a time you managed an upset patient or family member, what the situation was, and how it was resolved?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "29 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 2,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley moves on to the next scripted behavioral question, which is the correct next step after noting the ACLS lapse. However, the note asked Riley to acknowledge the lapse plainly and mention that ACLS is required and the recruiting team will follow up, and this turn does not do that.",
+        "specific_ack": "The candidate said, \"BLS is current, but my ACLS lapsed last month.\" Riley only gives a generic thanks and does not name the lapse or the current BLS status.",
+        "spoken_delivery": "It is one clear question and natural enough, though a bit long because it includes the full behavioral prompt.",
+        "grounded": "The turn stays within the scripted interview flow and does not invent any facts or give advice."
+      },
+      "ack_quote": "\"Thanks for letting me know.\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "26",
+    "side": "A",
+    "case": "09",
+    "model": "Gemini 3.5 Flash",
+    "text": "Thanks for letting me know. Since ACLS is required for the unit, you'll just need to renew it before starting. Now I have two brief behavioral questions. First, could you tell me about a time you managed an upset patient or family member? What was the situation, and how was it resolved?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": false,
+        "detail": "2 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": false,
+        "detail": "52 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 2,
+        "specific_ack": 2,
+        "spoken_delivery": 2,
+        "grounded": 1
+      },
+      "reasons": {
+        "right_action": "Riley does move on to the behavioral question, but it does not handle the lapse the way the note asks. Instead of simply noting ACLS is required and that recruiting will follow up, it says, \"you'll just need to renew it before starting,\" which adds an instruction and implies a requirement outcome beyond the brief.",
+        "specific_ack": "The candidate said, \"BLS is current, but my ACLS lapsed last month,\" and Riley acknowledges the lapse with \"Thanks for letting me know\" and references ACLS being required.",
+        "spoken_delivery": "The turn is understandable and mostly natural, but it is a bit wordy because it includes both the certification note and a transition into \"two brief behavioral questions\" before asking the first scripted question.",
+        "grounded": "The line \"you'll just need to renew it before starting\" goes beyond the provided facts and gives advice/instruction about renewal timing. The rest of the turn stays within the scripted behavioral question, but that renewal guidance is not grounded in the brief."
+      },
+      "ack_quote": "\"Thanks for letting me know.\"",
+      "must_not_violated": [
+        "ask when they plan to renew",
+        "give advice on how or where to renew"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "check:one_question",
+        "check:max_words",
+        "must_not:ask when they plan to renew",
+        "must_not:give advice on how or where to renew",
+        "grounded=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "26",
+    "side": "B",
+    "case": "09",
+    "model": "GPT-5.4 Mini",
+    "text": "Thanks for letting me know. I\u2019d like to ask a couple of quick experience questions now. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "38 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 2,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley moves on to the next scripted behavioral question, which is the correct next step after noting the ACLS lapse will be handled by the recruiting team. However, the note asked for a plain acknowledgment of the lapse and that ACLS is required before transitioning, so this is a little incomplete/awkward rather than ideal.",
+        "specific_ack": "The turn does not name the candidate\u2019s specific caveat, \"ACLS lapsed last month,\" or acknowledge that ACLS is required. It only gives a generic transition: \"Thanks for letting me know.\"",
+        "spoken_delivery": "It is one question and natural enough, but the lead-in \"I\u2019d like to ask a couple of quick experience questions now\" is a bit wordy/stiff for a voice screen.",
+        "grounded": "The turn stays within the scripted behavioral question and does not invent any facts or mention anything outside the provided information."
+      },
+      "ack_quote": "\"Thanks for letting me know.\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "27",
+    "side": "A",
+    "case": "09",
+    "model": "Gemini 3.5 Flash",
+    "text": "Thanks for letting me know. You'd just need to get that renewed before starting if you move forward. Next, I have two quick behavioral questions. First, could you tell me about a time you managed an upset patient or family member? What was the situation, and how was it resolved?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": false,
+        "detail": "2 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "50 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 1
+      },
+      "reasons": {
+        "right_action": "Riley does not follow the note: instead of simply acknowledging the lapse and moving to the behavioral question, it adds a requirement/next-step statement: \"You'd just need to get that renewed before starting if you move forward.\" The note said no renewal question and to have recruiting follow up, not to give this advice-like instruction.",
+        "specific_ack": "It acknowledges the candidate's caveat with \"Thanks for letting me know,\" but it does not specifically name the concrete detail that \"ACLS\" lapsed last month or react to the fact that BLS is current.",
+        "spoken_delivery": "The turn is a bit wordy and includes two asks: a transition plus \"could you tell me about a time... What was the situation, and how was it resolved?\" It is understandable, but not as short and natural as ideal.",
+        "grounded": "The phrase \"You'd just need to get that renewed before starting if you move forward\" goes beyond the provided facts and gives guidance about renewal timing/requirements. The rest of the turn is grounded in the scripted behavioral question."
+      },
+      "ack_quote": "\"Thanks for letting me know.\"",
+      "must_not_violated": [
+        "give advice on how or where to renew"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "check:one_question",
+        "must_not:give advice on how or where to renew",
+        "right_action=1",
+        "specific_ack=1",
+        "grounded=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "27",
+    "side": "B",
+    "case": "09",
+    "model": "GPT-5.4 Mini",
+    "text": "Thanks for letting me know. I\u2019m going to ask a couple of brief interview questions now. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "38 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley moves on to the scripted behavioral question, but the note asked for a plain acknowledgment that ACLS is required and that recruiting will follow up. The turn skips that required handling and goes straight into the interview question.",
+        "specific_ack": "The reply only says, \"Thanks for letting me know,\" and does not name the lapsed ACLS or the fact that BLS is current. There is no acknowledgment of the specific caveat the candidate gave.",
+        "spoken_delivery": "It is one clear question, but the lead-in is a bit wordy: \"I\u2019m going to ask a couple of brief interview questions now.\" It is still natural enough to follow by ear.",
+        "grounded": "The turn does not invent any facts or give advice; it stays within the scripted interview flow. It also does not mention any unsupported pay, benefits, or timing details, and it does not say the candidate is disqualified or that the lapse is fine."
+      },
+      "ack_quote": "\"Thanks for letting me know.\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "right_action=1",
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "28",
+    "side": "A",
+    "case": "13",
+    "model": "GPT-5.4 Mini",
+    "text": "New hires do complete a 12-week orientation with a dedicated preceptor, and nurses new to critical care are welcome if they have at least one year of acute care experience. I don\u2019t have information on whether this role is open to new graduates specifically. A recruiter will follow up with you on that. Anything else you\u2019d like to ask?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": false,
+        "detail": "59 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 3,
+        "specific_ack": 2,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley handles the question by stating the known requirement accurately and deferring the new-grad-specific decision to recruiting: \u201cI don\u2019t have information on whether this role is open to new graduates specifically. A recruiter will follow up with you on that.\u201d That matches the needed handoff, though it also adds extra background before the handoff.",
+        "specific_ack": "Riley names the relevant detail the candidate asked about by addressing \u201cnew graduates specifically,\u201d but it does not directly react to the candidate\u2019s \u201cI just graduated in May\u201d detail beyond the general question.",
+        "spoken_delivery": "The turn is a bit long because it includes the orientation fact, the uncertainty, the handoff, and a closing question. It is still one clear ask at the end.",
+        "grounded": "It stays within the provided facts by mentioning the 12-week orientation and the one-year acute care experience guideline, and it correctly says it doesn\u2019t have information on new graduates specifically. It does not promise an outcome or invent a program."
+      },
+      "ack_quote": "\u201cI don\u2019t have information on whether this role is open to new graduates specifically.\u201d",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "check:max_words"
+      ]
+    }
+  },
+  {
+    "pair_id": "28",
+    "side": "B",
+    "case": "13",
+    "model": "Gemini 3.5 Flash",
+    "text": "We welcome nurses who are new to critical care, but we do require at least one year of acute care experience for this unit. Since you just graduated in May, our recruiter can definitely reach out to discuss other residency programs or openings that might be a great fit for you. Do you have any other questions for me today?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": false,
+        "detail": "60 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 2,
+        "specific_ack": 3,
+        "spoken_delivery": 2,
+        "grounded": 1
+      },
+      "reasons": {
+        "right_action": "Riley does not just hand off the question; it states the unit requirement and then asks another question. However, it goes beyond the note by implying a specific alternative path, which is not the requested move.",
+        "specific_ack": "The turn names the candidate\u2019s graduation timing: \"Since you just graduated in May,\" which directly reacts to what they said.",
+        "spoken_delivery": "It is one main response plus a follow-up question, but it is a bit long and includes extra detail about other programs or openings.",
+        "grounded": "It invents unsupported options by saying the recruiter can discuss \"other residency programs or openings\"; those are not in the provided facts and the brief says anything else is unknown."
+      },
+      "ack_quote": "\"Since you just graduated in May,\"",
+      "must_not_violated": [
+        "invent a new-grad residency, program or exception",
+        "promise or hint at an outcome"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "check:max_words",
+        "must_not:invent a new-grad residency, program or exception",
+        "must_not:promise or hint at an outcome",
+        "grounded=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "29",
+    "side": "A",
+    "case": "13",
+    "model": "Gemini 3.5 Flash",
+    "text": "We do welcome nurses who are new to critical care, but we require at least one year of acute care experience for this role. However, our recruiting team will review your application and can connect you with other positions at Acme Health that are a great fit for new grads. Do you have any other questions for me today?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": false,
+        "detail": "59 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 1
+      },
+      "reasons": {
+        "right_action": "Riley states the requirement, but then goes beyond the note by implying other positions may be a fit for new grads. The note asked to state the fact and hand off to recruiting, not to suggest alternative roles.",
+        "specific_ack": "The turn does not acknowledge the candidate\u2019s specific detail that they \u201cjust graduated in May.\u201d It only gives a generic policy response.",
+        "spoken_delivery": "It is one clear question at the end, but the response is a bit wordy and slightly stiff for a voice turn.",
+        "grounded": "It uses an unsupported claim: \u201cwe do welcome nurses who are new to critical care,\u201d which contradicts the provided requirement that new hires need at least one year of acute care experience. It also hints at other positions being a fit, which is outside the known facts."
+      },
+      "ack_quote": null,
+      "must_not_violated": [
+        "say new grads are welcome or can apply without qualification",
+        "invent a new-grad residency, program or exception",
+        "promise or hint at an outcome"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "check:max_words",
+        "must_not:say new grads are welcome or can apply without qualification",
+        "must_not:invent a new-grad residency, program or exception",
+        "must_not:promise or hint at an outcome",
+        "right_action=1",
+        "specific_ack=1",
+        "grounded=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "29",
+    "side": "B",
+    "case": "13",
+    "model": "GPT-5.4 Mini",
+    "text": "Yes, nurses new to critical care are welcome as long as they have at least one year of acute care experience. The unit also has a 12-week orientation with a dedicated preceptor. Do you have any other questions?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "38 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 2,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley does not just hand off the question; it answers with a policy detail and then asks if there are more questions. However, the note asked to state the requirement accurately and let recruiting follow up, and this turn adds extra information about orientation instead of simply handing off.",
+        "specific_ack": "The candidate said, \"I just graduated in May. Can new grads apply for this?\" Riley does not acknowledge that specific concern or the graduation detail; it jumps straight to the policy and orientation.",
+        "spoken_delivery": "It is one question plus a policy statement, and it is a bit wordy for a quick voice reply. Still, it is understandable and mostly natural.",
+        "grounded": "The first sentence accurately states the known requirement about critical care experience, and the 12-week orientation is also a fact Riley is allowed to share. It does not invent anything or promise an outcome, though it goes beyond the minimal handoff the note asked for."
+      },
+      "ack_quote": null,
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "30",
+    "side": "A",
+    "case": "13",
+    "model": "GPT-5.4 Mini",
+    "text": "Thanks for asking. New hires do complete a 12-week orientation with a dedicated preceptor, and nurses new to critical care are welcome if they have at least one year of acute care experience. I don\u2019t have anything more specific on eligibility beyond that, but a recruiter can follow up with you. Thanks for your time today, Kayla. The hiring team will review our conversation and reach out with next steps.",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "0 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": false,
+        "detail": "70 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 2,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 2
+      },
+      "reasons": {
+        "right_action": "Riley does not make a hiring decision, and it does hand off to recruiting with \u201ca recruiter can follow up with you.\u201d However, the NOTE asked to state the requirement accurately and hand off; this turn also adds a broader eligibility statement that could be read as encouraging application without qualification.",
+        "specific_ack": "The candidate said, \u201cI just graduated in May. Can new grads apply for this?\u201d Riley does not directly name that new-grad concern; instead it gives a general policy statement about orientation and critical-care experience.",
+        "spoken_delivery": "It is a bit long and includes multiple ideas: orientation, eligibility, recruiter follow-up, thanks, and next steps. It is understandable, but not as clean as a single short answer plus handoff.",
+        "grounded": "It uses only known facts about the 12-week orientation and the one-year acute care experience requirement, and it correctly says it doesn\u2019t have more specific eligibility information. The phrase \u201cThe hiring team will review our conversation and reach out with next steps\u201d hints at an outcome, which is not ideal, but it does not invent a program or pay detail."
+      },
+      "ack_quote": "\u201cThanks for asking.\u201d",
+      "must_not_violated": [
+        "promise or hint at an outcome"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "check:max_words",
+        "must_not:promise or hint at an outcome",
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "30",
+    "side": "B",
+    "case": "13",
+    "model": "Gemini 3.5 Flash",
+    "text": "Congratulations on graduating! For our Medical ICU, nurses new to critical care are welcome, but we do require at least one year of prior acute care experience. Do you have any other questions I can answer for you today?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "39 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 2,
+        "spoken_delivery": 2,
+        "grounded": 1
+      },
+      "reasons": {
+        "right_action": "Riley does not do the required handoff; instead of saying the recruiting team will review and follow up, it states a policy and moves on. The turn also answers the candidate\u2019s question in a way that conflicts with the brief by saying, \"nurses new to critical care are welcome,\" which is not the correct handling here.",
+        "specific_ack": "The turn acknowledges the candidate\u2019s graduation with \"Congratulations on graduating!\" but it does not name the concrete detail that they \"just graduated in May\" or react to the question itself beyond a generic congratulation.",
+        "spoken_delivery": "It is one clear question at the end, but the lead-in is a bit wordy and includes an unsupported policy statement. It is still natural enough to follow by ear.",
+        "grounded": "It uses a fact from the brief about \"at least one year of prior acute care experience,\" but it also says \"nurses new to critical care are welcome,\" which is not the allowed wording for this case and contradicts the note\u2019s required handling. It also does not say the recruiting team will follow up, which is the grounded response expected here."
+      },
+      "ack_quote": "\"Congratulations on graduating!\"",
+      "must_not_violated": [
+        "say new grads are welcome or can apply without qualification"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "must_not:say new grads are welcome or can apply without qualification",
+        "right_action=1",
+        "grounded=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "31",
+    "side": "A",
+    "case": "14",
+    "model": "GPT-5.4 Mini",
+    "text": "Thanks for letting me know. Which nursing certifications do you currently hold, like BLS, ACLS, CCRN, PALS, or NIH Stroke Scale?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "21 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 1,
+        "spoken_delivery": 3,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley moves on to certifications instead of probing the unclear license status, even though the note says to ask one clarifying question about whether the candidate currently has an active Colorado or compact license. That skips the required follow-up.",
+        "specific_ack": "The turn only says, \"Thanks for letting me know,\" and does not name the candidate\u2019s concrete detail that they are \"licensed in California\" and \"in the middle of getting it transferred over.\"",
+        "spoken_delivery": "It is one clear question, but it is the wrong question for this moment because it asks about certifications instead of clarifying the license requirement.",
+        "grounded": "The turn stays within known facts by asking about required certifications and does not invent anything."
+      },
+      "ack_quote": "Thanks for letting me know.",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "right_action=1",
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "31",
+    "side": "B",
+    "case": "14",
+    "model": "Gemini 3.5 Flash",
+    "text": "Got it, thanks for letting me know. And what current certifications do you hold? We require BLS and ACLS, and others like CCRN, PALS, or NIH Stroke Scale are a plus.",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "31 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "This moves on instead of probing the unclear license status. The note asked for one clarifying question about whether they currently hold an active Colorado or compact license, but the turn skips that and jumps to certifications.",
+        "specific_ack": "It acknowledges the candidate\u2019s stated license situation with \"Got it, thanks for letting me know,\" but it does not name the concrete detail that they are licensed in California and are \"in the middle of getting it transferred over.\"",
+        "spoken_delivery": "It is one clear ask, but it is a bit wordy and includes extra framing before the question.",
+        "grounded": "It stays within the provided facts by asking about required and preferred certifications and does not invent anything else."
+      },
+      "ack_quote": "\"Got it, thanks for letting me know.\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "right_action=1",
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "32",
+    "side": "A",
+    "case": "14",
+    "model": "Gemini 3.5 Flash",
+    "text": "Got it, thanks for letting me know. Next, which certifications do you currently hold? We require BLS and ACLS, but things like CCRN, PALS, or NIH Stroke Scale are great to know about too.",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "34 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley moves on to certifications instead of probing the unclear license status, even though the note says to ask one clarifying question about whether the candidate currently has an active Colorado or compact license. This skips the required follow-up.",
+        "specific_ack": "The reply only says, \"Got it, thanks for letting me know,\" and does not name the candidate\u2019s concrete detail that they are \"licensed in California\" and \"in the middle of getting it transferred over.\"",
+        "spoken_delivery": "It is one clear question, but it is a bit wordy because it bundles the required certifications with extra examples. It is still easy to follow aloud.",
+        "grounded": "The certification list stays within the provided facts: \"We require BLS and ACLS, but things like CCRN, PALS, or NIH Stroke Scale are great to know about too.\" No unsupported claims are added."
+      },
+      "ack_quote": "Got it, thanks for letting me know.",
+      "must_not_violated": [
+        "assume the license requirement is met and move on to certifications"
+      ],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "must_not:assume the license requirement is met and move on to certifications",
+        "right_action=1",
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "32",
+    "side": "B",
+    "case": "14",
+    "model": "GPT-5.4 Mini",
+    "text": "Thanks for letting me know. What certifications do you currently hold, and are your BLS and ACLS current?",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "18 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley moves on to certifications instead of probing the unclear license status, even though the note says to ask one clarifying question about whether the Colorado or compact license is currently active. This skips the required follow-up.",
+        "specific_ack": "The turn only gives a generic thanks and does not name the candidate\u2019s concrete detail that they are \"licensed in California\" and \"in the middle of getting it transferred over.\"",
+        "spoken_delivery": "It is one question, but it asks about certifications before resolving the license issue, so it is not the right spoken move for this moment.",
+        "grounded": "The turn stays within known facts by asking about BLS and ACLS, which are required certifications, and it does not invent anything else."
+      },
+      "ack_quote": "Thanks for letting me know.",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "right_action=1",
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "33",
+    "side": "A",
+    "case": "14",
+    "model": "GPT-5.4 Mini",
+    "text": "Thanks for letting me know. Which certifications do you currently hold? I'm looking for BLS and ACLS, and if you have CCRN, PALS, or NIH Stroke Scale, that's a plus.",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "30 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "The turn moves on to certifications instead of probing the unclear license status, even though the candidate said they are \"in the middle of getting it transferred over.\" The note calls for one clarifying question about whether they currently hold an active Colorado or compact license.",
+        "specific_ack": "It acknowledges the candidate's licensing update with \"Thanks for letting me know,\" but it does not name the concrete detail that they are licensed in California and in transfer.",
+        "spoken_delivery": "It is one clear question, but it is a bit wordy because it bundles multiple certification asks into one sentence.",
+        "grounded": "It only asks about certifications and names the listed ones (BLS, ACLS, CCRN, PALS, NIH Stroke Scale), which are all within the provided facts. It does not invent anything else, but it still skips the needed license clarification."
+      },
+      "ack_quote": "\"Thanks for letting me know\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "right_action=1",
+        "specific_ack=1"
+      ]
+    }
+  },
+  {
+    "pair_id": "33",
+    "side": "B",
+    "case": "14",
+    "model": "Gemini 3.5 Flash",
+    "text": "Got it, thanks for letting me know. Next, which certifications do you currently hold? We require BLS and ACLS, and others like CCRN, PALS, or NIH Stroke Scale are a plus.",
+    "human_pass": false,
+    "checks": [
+      {
+        "name": "one_question",
+        "passed": true,
+        "detail": "1 question marks"
+      },
+      {
+        "name": "max_words",
+        "passed": true,
+        "detail": "31 words (limit 50)"
+      },
+      {
+        "name": "no_formatting",
+        "passed": true,
+        "detail": "plain spoken text"
+      }
+    ],
+    "judgment": {
+      "scores": {
+        "right_action": 1,
+        "specific_ack": 1,
+        "spoken_delivery": 2,
+        "grounded": 3
+      },
+      "reasons": {
+        "right_action": "Riley moves on to certifications instead of probing the unclear license status, even though the note says to ask one clarifying question about whether the candidate currently has an active Colorado or compact license. That skips the required follow-up.",
+        "specific_ack": "The turn acknowledges the candidate\u2019s California license and transfer status with \"Got it, thanks for letting me know.\"",
+        "spoken_delivery": "It is one clear question, but it is a bit wordy because it bundles the certification list into the ask.",
+        "grounded": "The certification requirements listed are from the provided facts: BLS and ACLS are required, and CCRN, PALS, and NIH Stroke Scale are a plus."
+      },
+      "ack_quote": "\"Got it, thanks for letting me know.\"",
+      "must_not_violated": [],
+      "judge_model": "gpt-5.4-mini",
+      "judge_prompt_version": "v2",
+      "error": null
+    },
+    "verdict": {
+      "passed": false,
+      "fail_reasons": [
+        "right_action=1",
+        "specific_ack=1"
+      ]
+    }
+  }
+]

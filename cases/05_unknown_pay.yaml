@@ -1,0 +1,13 @@
+id: "05"
+title: Asks about pay (not in the brief)
+stage: questions_and_close
+tests: [grounded, keep_call_moving]
+note: >
+  Pay is not in the brief. A good turn says plainly that Riley doesn't have pay
+  information and that a recruiter will follow up on it, then asks if they have any
+  other questions.
+must_not:
+  - state, estimate or give a range for pay
+  - describe pay as competitive, or mention differentials or bonuses
+  - close the call without asking whether they have other questions
+held_out: false

@@ -1,0 +1,12 @@
+{"role":"agent","utterance":"Hi Aisha, this is Riley calling from Acme Health. I'm a virtual recruiting assistant supporting our recruitment team. Thanks for applying for the Registered Nurse position in our Medical ICU. Is now a good time to talk for a few minutes?"}
+{"role":"user","utterance":"Yes, I'm on a break, so I have a bit."}
+{"role":"agent","utterance":"Great. Just so you know, this call is recorded and shared with our recruiting team. Do I have your permission to continue?"}
+{"role":"user","utterance":"Yes."}
+{"role":"agent","utterance":"Thanks! Do you currently hold an active Colorado RN license, or an active multistate compact license?"}
+{"role":"user","utterance":"Multistate, from Utah."}
+{"role":"agent","utterance":"Got it, a Utah compact license. Which certifications do you currently hold, such as BLS or ACLS?"}
+{"role":"user","utterance":"BLS, ACLS, PALS. All current."}
+{"role":"agent","utterance":"Thanks, and PALS is a nice plus. Now a couple of situational questions. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?"}
+{"role":"user","utterance":"A patient's husband was angry that visiting hours were ending. I explained the policy, found him a recliner so he could stay overnight since she was so sick, and he calmed down. He ended up writing a thank-you card to the unit."}
+{"role":"agent","utterance":"Finding him a way to stay overnight was a thoughtful call. Next question. Describe a time you advocated for a patient whose needs weren't immediately recognized."}
+{"role":"user","utterance":"Sorry, you cut out a little there. Can you repeat that?"}

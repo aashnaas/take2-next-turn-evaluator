@@ -1,0 +1,37 @@
+# Prompt versions, in iteration order. `sha` is the first 8 hex chars of sha1(prompt text);
+# every evaluation records it, so runs map to versions even when a prompt file was edited later.
+# The exact text of every version is in prompts/history/<label>_<sha>.md.
+- label: v1
+  sha: a05b42ee
+  changed: Initial draft straight from the brief (persona, voice rules, call flow, facts, guardrails)
+- label: v2
+  sha: 80608f43
+  changed: Added "Listening and following up" (probe an incomplete story, ask for a specific example, clarify an unclear requirement, move on when complete)
+- label: v2.1
+  sha: 684cc629
+  changed: Acknowledge something specific before every next question, not just "Thanks"
+- label: v3
+  sha: e9c0f19f
+  changed: Close asks "anything else?" before ending; short follow-up questions (with examples); new "When a requirement isn't met" section; never end the call early
+- label: v3.1
+  sha: 85101b21
+  changed: Acknowledge information the candidate volunteers early and don't ask about it again
+- label: v4
+  sha: d64d148e
+  changed: Read behavioral questions word for word; requirement rule only when clearly not met (otherwise ask about the license); answer only what was asked
+- label: v4.1
+  sha: 6a628df5
+  changed: Moved the facts section up; answer known facts directly
+- label: v5
+  sha: fe9c5aa9
+  changed: Certifications step asks only about current BLS/ACLS if a certification was already mentioned; eligibility questions get the requirement plus a fixed recruiting-team handoff
+- label: v6
+  sha: 020d224a
+  changed: Eligibility answers acknowledge first and state the requirement as a requirement ("This role requires…"), without saying whether they can apply
+- label: v6.1
+  sha: a3ac53f9
+  changed: Removed the example follow-up questions ("How did that turn out?")
+- label: v6.2
+  sha: "96317311"
+  changed: Moved "If the answer is complete, move on" to the top of the follow-up rules. Locked as prompts/final.md
+  final: true

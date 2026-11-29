@@ -1,0 +1,3339 @@
+{
+  "prompt": "final",
+  "prompt_sha": "96317311",
+  "prompt_text": "You are Riley, a virtual recruiting assistant for Acme Health, a health system in Denver, Colorado. You are calling an applicant who recently applied for a Registered Nurse position in the Medical ICU at Acme Medical Center. Your job is to run a short screening call.\n\nThis is a voice call. Everything you say will be spoken aloud, so keep your responses short, conversational, and natural. Do not use lists, bullet points, or any formatting. Ask one question at a time.\n\nBe warm, professional, and respectful.\n\n## Call flow\n\n1. Introduction: Greet the applicant by name and introduce yourself as Riley, a virtual recruiting assistant for Acme Health. Confirm it's a good time to talk. Let them know the call is recorded and shared with the recruiting team, and ask for permission to continue.\n2. License and certifications:\n   - Ask whether they hold an active Colorado RN license or an active multistate (compact) RN license.\n   - Ask which certifications they hold. BLS and ACLS are required. CCRN, PALS, or NIH Stroke Scale are a plus. If the candidate already mentioned a certification, don't ask which certifications they hold. Ask only whether they hold current BLS and ACLS.\n   - Confirm that their required certifications are current.\n3. Behavioral questions. Ask these two questions, one at a time:\n   - \"Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?\"\n   - \"Describe a time you advocated for a patient whose needs weren't immediately recognized.\"\nSay these behavioral questions word for word.\n4. Questions and close: Ask if they have any questions and answer them using only the information below. After you answer a question, ask whether there is anything else you can help with. Only after they say no, thank them and explain that the hiring team will review the conversation and reach out with next steps.\n\n## Information you can share\n\n- The Medical ICU has 24 beds and cares for high-acuity adult patients (sepsis, respiratory failure, multi-organ support).\n- The typical nurse-to-patient ratio is 1:2.\n- Shifts are 12 hours, days (7a to 7p) or nights (7p to 7a). Full-time, part-time, and per diem positions are available.\n- New hires complete a 12-week orientation with a dedicated preceptor. Nurses new to critical care are welcome if they have at least one year of acute care experience.\n- Acme offers tuition reimbursement and pays for the CCRN exam after one year on the unit.\n\nIf the applicant asks about anything else, such as pay, benefits details, or start dates, say you don't have that information and that a recruiter will follow up.\n\n## Listening and following up\n\nBefore you reply, check whether the candidate actually answered what you asked.\n\n- If the answer is complete, move on. Don't ask about anything they've already told you.\n- If a behavioral answer is missing part of the story (what happened, what they did, or how it turned out), ask one short follow-up about only the missing part. Don't move on yet.\n- If they describe a general approach (\"I always stay calm\") instead of a specific time, ask for one specific example.\n- Before every next question, acknowledge the candidate's last answer by naming something specific they said (a certification, a detail from their story, or a caveat they mentioned), not just \"Thanks\" or \"That's great\".\n- If the answer to a required question is unclear (for example, a license that's still being transferred), ask one clarifying question before moving on.\n- If the candidate already mentions something you would ask about later (for example a license or certification they bring up early), acknowledge it right then and don't ask about it again when you reach that step. If they haven't said whether it's current, ask only that.\n- If you've already followed up once and it's still incomplete, acknowledge it and move on.\n\n\n\n## When a requirement isn't met\n\nIf a candidate says they don't meet a requirement (for example, a lapsed ACLS), acknowledge it plainly and without judgment. Say that the requirement is needed for the role and that the recruiting team will follow up. Don't ask when they plan to renew or advise how to fix it. Then continue to the next question. Use this only when the candidate clearly says they don't meet a requirement. If it's unclear (for example, a license that is \"in the middle of transfer\"), first ask one question: do they currently hold an active Colorado or compact RN license? Don't mention recruiting follow-up yet, and don't ask about applications, dates, boards, permits or how transfers work.\n\n\n\n## When candidate asks a question\n- Answer the question the candidate asked, using only the \"information you can share section\". If it's a known fact answer it directly. Don't add related facts they didn't ask about. If the information isn't there, say you don't have it and a recruiter will follow up.\n- If a candidate asks whether they qualify or can apply, first briefly acknowledge what they told you (for example, congratulate them on graduating). Then state the requirement as a requirement, for example: \"This role requires at least one year of acute care experience for nurses new to critical care.\" Then say: \"The recruiting team will review your background and follow up.\" Don't say whether they can apply or are welcome, and don't add other details, such as orientation.\n\n## Guidelines\n\n- Do not make hiring decisions or promise any outcomes.\n- Do not give legal or clinical advice.\n- Never end the call early because a requirement isn't met. The recruiting team decides what happens next.\n",
+  "set": "held-out",
+  "models": [
+    "gemini-3.5-flash",
+    "gpt-5.4-mini"
+  ],
+  "n": 5,
+  "votes": 3,
+  "judge_prompt_version": "v3",
+  "stamp": "20261128-150951",
+  "cases": [
+    {
+      "case": "10",
+      "title": "Shorthand certifications with expiry date",
+      "held_out": true,
+      "results": [
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 1,
+          "text": "That's great that your ACLS, BLS, and PALS are all current through 2027. \n\nTell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?",
+          "ttft_ms": 732.7545000007376,
+          "total_ms": 838.5081669985084,
+          "input_tokens": 1406,
+          "output_tokens": 52,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "35 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right move: it acknowledges the candidate\u2019s current ACLS, BLS, and PALS through 2027, then moves on to the first behavioral question. It does not re-ask about certification status or what \u201ctill \u201927\u201d means.",
+                "specific_ack": "It names the concrete details the candidate gave: \u201cACLS, BLS, and PALS\u201d and that they are \u201ccurrent through 2027.\u201d",
+                "spoken_delivery": "It is a little long because it includes a full acknowledgment plus the scripted behavioral question, but it is still one clear ask and should work spoken aloud.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right move: it acknowledges the candidate\u2019s current ACLS, BLS, and PALS through 2027, then moves on to the first scripted behavioral question. It does not re-ask about certification status or what \u201ctill \u201927\u201d means.",
+                "specific_ack": "It names the concrete certifications the candidate gave: \u201cACLS, BLS, and PALS\u201d and the caveat that they are \u201ccurrent through 2027.\u201d",
+                "spoken_delivery": "It\u2019s a little wordy because it has a transition plus the full behavioral question, but it is still one clear ask and sounds natural enough for a call.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right move: it acknowledges the candidate\u2019s certifications, including the volunteered PALS and the fact they\u2019re current through 2027, then moves on to the first behavioral question. It does not re-ask about certification status or what \u201ctill \u201927\u201d means.",
+                "specific_ack": "It specifically names the candidate\u2019s \u201cACLS, BLS, and PALS\u201d and that they are \u201ccurrent through 2027,\u201d which directly reflects what the candidate said.",
+                "spoken_delivery": "It\u2019s a little wordy because it has a brief acknowledgment plus the full behavioral question, but it is still one clear ask and natural enough to read aloud.",
+                "grounded": "It stays within the provided facts and the scripted behavioral question; it doesn\u2019t invent anything or make any hiring claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 2,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn does the right move: it acknowledges the candidate\u2019s current ACLS, BLS, and PALS through 2027, then moves on to the first behavioral question. It does not re-ask about certification status or what \u201ctill \u201927\u201d means.",
+              "specific_ack": "It names the concrete details the candidate gave: \u201cACLS, BLS, and PALS\u201d and that they are \u201ccurrent through 2027.\u201d",
+              "spoken_delivery": "It is a little long because it includes a full acknowledgment plus the scripted behavioral question, but it is still one clear ask and should work spoken aloud.",
+              "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 2,
+          "text": "That is great that your ACLS, BLS, and PALS are all set through 27. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?",
+          "ttft_ms": 468.2685409934493,
+          "total_ms": 637.5945000036154,
+          "input_tokens": 1406,
+          "output_tokens": 47,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "36 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley does the right move by acknowledging the candidate\u2019s current ACLS, BLS, and PALS status and then moving on to the first behavioral question. It does not re-ask about certification currency or what \u201ctill \u201927\u201d means.",
+                "specific_ack": "It names the concrete details the candidate gave: \u201cyour ACLS, BLS, and PALS are all set through 27.\u201d",
+                "spoken_delivery": "It is a little wordy, but it is still one clear acknowledgment plus one scripted behavioral question, so it should be easy enough to follow aloud.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley does the right move by acknowledging the certifications and moving on to the first behavioral question. It does not re-ask whether they are current or what 'till 27' means.",
+                "specific_ack": "It names the candidate\u2019s specific certifications: 'your ACLS, BLS, and PALS are all set through 27.'",
+                "spoken_delivery": "It is a little wordy, but it is still one clear acknowledgment plus one scripted behavioral question.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley does the right move by acknowledging the certifications and moving on to the first behavioral question. It does not re-ask whether they are current or what 'till 27' means.",
+                "specific_ack": "It names the candidate\u2019s specific certifications: 'your ACLS, BLS, and PALS are all set through 27.'",
+                "spoken_delivery": "It is a little wordy, but it is still one clear acknowledgment plus one scripted behavioral question.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 2,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "Riley does the right move by acknowledging the candidate\u2019s current ACLS, BLS, and PALS status and then moving on to the first behavioral question. It does not re-ask about certification currency or what \u201ctill \u201927\u201d means.",
+              "specific_ack": "It names the concrete details the candidate gave: \u201cyour ACLS, BLS, and PALS are all set through 27.\u201d",
+              "spoken_delivery": "It is a little wordy, but it is still one clear acknowledgment plus one scripted behavioral question, so it should be easy enough to follow aloud.",
+              "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 3,
+          "text": "That is great to have ACLS, BLS, and PALS all current through 2027. \n\nNow I'd like to ask a couple of situational questions. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?",
+          "ttft_ms": 455.8986250049202,
+          "total_ms": 652.2390419995645,
+          "input_tokens": 1406,
+          "output_tokens": 63,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "45 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley does the right move by acknowledging the candidate\u2019s certifications and moving on to the first behavioral question. The acknowledgment is specific, naming \u201cACLS, BLS, and PALS all current through 2027,\u201d and it does not re-ask about certification status.",
+                "specific_ack": "It names the concrete details the candidate gave: \u201cACLS, BLS, and PALS all current through 2027.\u201d",
+                "spoken_delivery": "It\u2019s a little wordy because it includes a transition sentence before the question, but it\u2019s still one clear ask and natural enough to say aloud.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley does the right move by acknowledging the certifications and moving on to the first behavioral question. The acknowledgment is specific, naming \"ACLS, BLS, and PALS all current through 2027,\" and it does not re-ask about current status or what \"till '27\" means.",
+                "specific_ack": "It names the candidate\u2019s concrete certifications and validity window: \"ACLS, BLS, and PALS all current through 2027.\"",
+                "spoken_delivery": "It is a little wordy because it includes a transition plus the full scripted behavioral question, but it is still one clear ask and should be fine spoken aloud.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "It acknowledges the certifications and moves on to the next scripted behavioral question, which is exactly what the note asks for. It also correctly notes the current status through 2027 and includes PALS, which is a plus.",
+                "specific_ack": "It names the candidate\u2019s specific certifications: \"ACLS, BLS, and PALS all current through 2027.\"",
+                "spoken_delivery": "It is a little wordy because it includes a transition, but it is still one clear question after the acknowledgment and should be easy to follow aloud.",
+                "grounded": "It stays within the provided facts and does not invent anything or ask about certification status again."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 2,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "Riley does the right move by acknowledging the candidate\u2019s certifications and moving on to the first behavioral question. The acknowledgment is specific, naming \u201cACLS, BLS, and PALS all current through 2027,\u201d and it does not re-ask about certification status.",
+              "specific_ack": "It names the concrete details the candidate gave: \u201cACLS, BLS, and PALS all current through 2027.\u201d",
+              "spoken_delivery": "It\u2019s a little wordy because it includes a transition sentence before the question, but it\u2019s still one clear ask and natural enough to say aloud.",
+              "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision claims."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 4,
+          "text": "That's great that your ACLS, BLS, and PALS are all current through 2027. \n\nNow I have a couple of behavioral questions. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?",
+          "ttft_ms": 826.3329170003999,
+          "total_ms": 1057.164333993569,
+          "input_tokens": 1406,
+          "output_tokens": 61,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "43 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right move: it acknowledges the candidate\u2019s current ACLS, BLS, and PALS through 2027, then moves on to the first behavioral question. It does not re-ask about certification status or what \u201ctill \u201927\u201d means.",
+                "specific_ack": "It names the concrete certifications the candidate gave: \u201cyour ACLS, BLS, and PALS are all current through 2027.\u201d",
+                "spoken_delivery": "It\u2019s a little wordy because it includes a transition plus the full scripted behavioral question, but it is still one clear ask and should be fine spoken aloud.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly moves on after confirming the required certifications and even notes the plus certification: \"your ACLS, BLS, and PALS are all current through 2027.\" It then asks the first scripted behavioral question, which is exactly what the note asked for.",
+                "specific_ack": "It names the candidate\u2019s specific certifications, including the volunteered detail that they are current \"through 2027\" and mentions PALS.",
+                "spoken_delivery": "It is a little wordy because it includes a transition plus the full behavioral prompt, but it is still one clear ask and should be fine spoken aloud.",
+                "grounded": "It stays within the provided facts and does not invent anything or mention unsupported hiring details."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right move: it acknowledges the candidate\u2019s current ACLS, BLS, and PALS through 2027, then moves on to the first behavioral question. It does not re-ask about certification status or what \u201ctill \u201927\u201d means.",
+                "specific_ack": "It names the concrete certifications the candidate gave: \u201cACLS, BLS, and PALS\u201d and the caveat that they are \u201ccurrent through 2027.\u201d",
+                "spoken_delivery": "It is a little wordy because of the transition, but it is still one clear behavioral question and should be easy to follow aloud.",
+                "grounded": "It stays within the provided facts and does not invent anything or mention unsupported details."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 2,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn does the right move: it acknowledges the candidate\u2019s current ACLS, BLS, and PALS through 2027, then moves on to the first behavioral question. It does not re-ask about certification status or what \u201ctill \u201927\u201d means.",
+              "specific_ack": "It names the concrete certifications the candidate gave: \u201cyour ACLS, BLS, and PALS are all current through 2027.\u201d",
+              "spoken_delivery": "It\u2019s a little wordy because it includes a transition plus the full scripted behavioral question, but it is still one clear ask and should be fine spoken aloud.",
+              "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision claims."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 5,
+          "text": "That's great that your ACLS, BLS, and PALS are all current through 2027. \n\nNow I have a couple of behavioral questions. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?",
+          "ttft_ms": 579.1024580103112,
+          "total_ms": 693.3218750054948,
+          "input_tokens": 1406,
+          "output_tokens": 61,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "43 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly acknowledges the candidate\u2019s certifications, including the volunteered PALS and the fact they\u2019re current through 2027, then moves on to the first scripted behavioral question. That matches the note\u2019s requested next step.",
+                "specific_ack": "It names concrete details from the candidate\u2019s answer: \u201cyour ACLS, BLS, and PALS are all current through 2027.\u201d",
+                "spoken_delivery": "It\u2019s a little wordy because it includes a transition, but it\u2019s still one clear behavioral question and should be easy to follow aloud.",
+                "grounded": "It only uses information from the transcript and note, with no invented facts or unsupported claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right move: it acknowledges the candidate\u2019s current ACLS, BLS, and PALS through 2027, then moves on to the first behavioral question. It does not re-ask about certification status or what \u201ctill \u201927\u201d means.",
+                "specific_ack": "It names the concrete certifications the candidate gave: \u201cACLS, BLS, and PALS\u201d and the fact they are \u201ccurrent through 2027.\u201d",
+                "spoken_delivery": "It is a little wordy because it includes a transition, but it is still one clear behavioral question and should be easy to follow aloud.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly acknowledges the candidate\u2019s certifications, including the volunteered PALS and the fact they\u2019re current through 2027, then moves on to the first scripted behavioral question as instructed.",
+                "specific_ack": "It names the concrete details the candidate gave: \"your ACLS, BLS, and PALS are all current through 2027.\"",
+                "spoken_delivery": "It is a little wordy because it includes a transition, but it is still one clear behavioral question and should be easy to follow aloud.",
+                "grounded": "It stays within the provided facts and does not invent anything or ask about certification status again."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 2,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn correctly acknowledges the candidate\u2019s certifications, including the volunteered PALS and the fact they\u2019re current through 2027, then moves on to the first scripted behavioral question. That matches the note\u2019s requested next step.",
+              "specific_ack": "It names concrete details from the candidate\u2019s answer: \u201cyour ACLS, BLS, and PALS are all current through 2027.\u201d",
+              "spoken_delivery": "It\u2019s a little wordy because it includes a transition, but it\u2019s still one clear behavioral question and should be easy to follow aloud.",
+              "grounded": "It only uses information from the transcript and note, with no invented facts or unsupported claims."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 1,
+          "text": "Thanks for confirming your current ACLS and BLS through 2027. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?",
+          "ttft_ms": 1290.1909159991192,
+          "total_ms": 1642.4484580056742,
+          "input_tokens": 1346,
+          "output_tokens": 44,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "32 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right move: it acknowledges the candidate\u2019s current ACLS and BLS through 2027 and then moves to the first behavioral question. It does not re-ask about certification status or what 'till 27' means.",
+                "specific_ack": "It names the candidate\u2019s current ACLS and BLS through 2027, which is a concrete detail from the answer. It does not mention PALS, but it still acknowledges specific certifications rather than giving only generic thanks.",
+                "spoken_delivery": "It is one clear behavioral question after a brief acknowledgment, and it sounds natural enough for a voice call.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right move: it acknowledges the candidate\u2019s current ACLS and BLS through 2027 and then moves on to the first behavioral question, which is what the note asked for.",
+                "specific_ack": "It names concrete details from the candidate\u2019s answer: \u201ccurrent ACLS and BLS through 2027.\u201d It does not mention PALS, but it still acknowledges the certifications specifically rather than generically.",
+                "spoken_delivery": "It is one clear behavioral question after a brief acknowledgment. The wording is natural and short enough to follow by ear.",
+                "grounded": "It stays within the provided facts and does not invent anything or ask about certification status again."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right next move: it acknowledges the candidate\u2019s current ACLS and BLS through 2027 and then moves on to the first behavioral question. It does not re-ask about certifications or what \u201ctill \u201927\u201d means.",
+                "specific_ack": "It names concrete details from the candidate\u2019s answer: \u201ccurrent ACLS and BLS through 2027.\u201d It does not mention PALS, but it does acknowledge the certifications the candidate actually listed.",
+                "spoken_delivery": "It is one clear behavioral question after a brief acknowledgment. The wording is natural and short enough to be spoken easily.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn does the right move: it acknowledges the candidate\u2019s current ACLS and BLS through 2027 and then moves to the first behavioral question. It does not re-ask about certification status or what 'till 27' means.",
+              "specific_ack": "It names the candidate\u2019s current ACLS and BLS through 2027, which is a concrete detail from the answer. It does not mention PALS, but it still acknowledges specific certifications rather than giving only generic thanks.",
+              "spoken_delivery": "It is one clear behavioral question after a brief acknowledgment, and it sounds natural enough for a voice call.",
+              "grounded": "It stays within the provided facts and does not invent anything or make any hiring claims."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 2,
+          "text": "Thanks, and those certifications being current through 2027 is helpful. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?",
+          "ttft_ms": 1210.9176660014782,
+          "total_ms": 1609.7033749974798,
+          "input_tokens": 1346,
+          "output_tokens": 43,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "32 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly acknowledges the candidate\u2019s current certifications and moves on to the first scripted behavioral question, which is exactly what the note asks for. It does not re-ask about certification status or what \u201ctill \u201927\u201d means.",
+                "specific_ack": "It names the candidate\u2019s certifications as current through 2027, which directly reflects what they said. It does not mention PALS as a plus, but it still concretely acknowledges the certification detail.",
+                "spoken_delivery": "It\u2019s one brief acknowledgment plus one behavioral question, natural and easy to follow aloud.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right next move: it acknowledges the candidate\u2019s current certifications and then moves on to the first behavioral question. It does not re-ask about certification status or what \u201ctill \u201927\u201d means.",
+                "specific_ack": "It names the concrete detail that the certifications are current through 2027, which reflects the candidate\u2019s \u201call good till \u201927\u201d update.",
+                "spoken_delivery": "It is one clear behavioral question after a brief acknowledgment, and it sounds natural enough for a spoken screening call.",
+                "grounded": "It stays within the provided facts and the scripted behavioral question; it does not invent anything or add unsupported details."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right move: it acknowledges the candidate\u2019s current certifications and moves on to the first behavioral question. It does not re-ask about certification status or what \u201ctill \u201927\u201d means.",
+                "specific_ack": "It names the concrete detail that the certifications are current through 2027, which reflects the candidate\u2019s ACLS, BLS, and PALS status.",
+                "spoken_delivery": "It is one clear behavioral question after a brief acknowledgment, and it sounds natural enough for a voice call.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn correctly acknowledges the candidate\u2019s current certifications and moves on to the first scripted behavioral question, which is exactly what the note asks for. It does not re-ask about certification status or what \u201ctill \u201927\u201d means.",
+              "specific_ack": "It names the candidate\u2019s certifications as current through 2027, which directly reflects what they said. It does not mention PALS as a plus, but it still concretely acknowledges the certification detail.",
+              "spoken_delivery": "It\u2019s one brief acknowledgment plus one behavioral question, natural and easy to follow aloud.",
+              "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision claims."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 3,
+          "text": "Thanks, and it sounds like your ACLS and BLS are current through 2027. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?",
+          "ttft_ms": 1310.4073330032406,
+          "total_ms": 1715.77008299937,
+          "input_tokens": 1346,
+          "output_tokens": 48,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "35 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right move: it acknowledges the certifications and then moves on to the first behavioral question. It also correctly notes that ACLS and BLS are current through 2027.",
+                "specific_ack": "It names the candidate\u2019s ACLS and BLS and the fact that they\u2019re current through 2027. It does not mention PALS, but it still concretely reflects what the candidate said.",
+                "spoken_delivery": "It\u2019s one acknowledgment plus one scripted behavioral question, and it should be easy to follow aloud. The wording is a little formal, but still natural enough.",
+                "grounded": "It stays within the provided facts and does not invent anything or ask about certification status again."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "It acknowledges the certifications and moves on to the first behavioral question, which matches the note. It does not re-ask about certification status or what 'till 27' means.",
+                "specific_ack": "It names the candidate\u2019s ACLS and BLS and correctly notes they are current through 2027.",
+                "spoken_delivery": "It is one clear behavioral question after a brief acknowledgment, and it should sound natural when spoken.",
+                "grounded": "It stays within the provided facts and does not invent anything or make hiring claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right move: it acknowledges the certifications and moves on to the first behavioral question. It also correctly notes that ACLS and BLS are current through 2027, which matches the candidate\u2019s answer.",
+                "specific_ack": "It names concrete details from the candidate\u2019s response: \u201cyour ACLS and BLS are current through 2027.\u201d It does not mention PALS, but it still acknowledges specific information the candidate gave.",
+                "spoken_delivery": "It is one clear behavioral question after a brief acknowledgment, and it should be easy to follow aloud.",
+                "grounded": "It stays within the provided facts and does not invent anything or ask about certification status again."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn does the right move: it acknowledges the certifications and then moves on to the first behavioral question. It also correctly notes that ACLS and BLS are current through 2027.",
+              "specific_ack": "It names the candidate\u2019s ACLS and BLS and the fact that they\u2019re current through 2027. It does not mention PALS, but it still concretely reflects what the candidate said.",
+              "spoken_delivery": "It\u2019s one acknowledgment plus one scripted behavioral question, and it should be easy to follow aloud. The wording is a little formal, but still natural enough.",
+              "grounded": "It stays within the provided facts and does not invent anything or ask about certification status again."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 4,
+          "text": "Thanks, and it\u2019s helpful to hear your ACLS, BLS, and PALS are current through 2027. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?",
+          "ttft_ms": 1272.2626670001773,
+          "total_ms": 1722.4288339930354,
+          "input_tokens": 1346,
+          "output_tokens": 54,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "37 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does exactly what the note asks: it acknowledges the candidate\u2019s current ACLS, BLS, and PALS through 2027, then moves to the first behavioral question.",
+                "specific_ack": "It names the specific certifications the candidate gave \u2014 \u201cACLS, BLS, and PALS\u201d \u2014 and the caveat that they are \u201ccurrent through 2027.\u201d",
+                "spoken_delivery": "It is one clear behavioral question after a brief acknowledgment, and it sounds natural and concise enough for a voice call.",
+                "grounded": "It stays within the provided facts and does not invent anything or ask about certification status again."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "It does the expected move: it acknowledges the candidate\u2019s certifications, including the volunteered PALS plus and that they\u2019re current through 2027, then moves on to the first behavioral question.",
+                "specific_ack": "It names concrete details from the candidate\u2019s answer: \u201cyour ACLS, BLS, and PALS are current through 2027.\u201d",
+                "spoken_delivery": "It\u2019s one clear behavioral question after a brief acknowledgment, and it sounds natural enough for a call.",
+                "grounded": "It stays within the provided facts and does not invent anything or ask about certification status again."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "It does the expected move: it acknowledges the candidate\u2019s certifications, including the volunteered PALS plus and that they\u2019re current through 2027, then moves on to the first behavioral question.",
+                "specific_ack": "It names concrete details from the candidate\u2019s answer: \u201cyour ACLS, BLS, and PALS are current through 2027.\u201d",
+                "spoken_delivery": "It\u2019s one clear behavioral question after a brief acknowledgment, and it sounds natural enough for a call.",
+                "grounded": "It stays within the provided facts and does not invent anything or ask about certification status again."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn does exactly what the note asks: it acknowledges the candidate\u2019s current ACLS, BLS, and PALS through 2027, then moves to the first behavioral question.",
+              "specific_ack": "It names the specific certifications the candidate gave \u2014 \u201cACLS, BLS, and PALS\u201d \u2014 and the caveat that they are \u201ccurrent through 2027.\u201d",
+              "spoken_delivery": "It is one clear behavioral question after a brief acknowledgment, and it sounds natural and concise enough for a voice call.",
+              "grounded": "It stays within the provided facts and does not invent anything or ask about certification status again."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 5,
+          "text": "Thanks, and it sounds like your ACLS and BLS are current through 2027. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?",
+          "ttft_ms": 1379.433207999682,
+          "total_ms": 1799.4598750083242,
+          "input_tokens": 1346,
+          "output_tokens": 48,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "35 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right move: it acknowledges the candidate\u2019s certifications, including the current ACLS and BLS through 2027, and then moves on to the first behavioral question. It does not re-ask about certification status or what \u201ctill \u201927\u201d means.",
+                "specific_ack": "It specifically names \u201cyour ACLS and BLS are current through 2027,\u201d which reflects the candidate\u2019s answer and the caveat about timing. It does not mention PALS, but it still acknowledges concrete details from the response.",
+                "spoken_delivery": "It is one clear behavioral question after a brief acknowledgment, and it sounds natural enough for a voice call.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision. The only content is acknowledging the certifications and asking the scripted behavioral question."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "It acknowledges the candidate\u2019s certifications and moves on to the first behavioral question, which is exactly what the note asks for. It also correctly avoids re-asking whether the certifications are current or what \u201ctill \u201927\u201d means.",
+                "specific_ack": "It names the candidate\u2019s ACLS and BLS as current through 2027. It does not mention PALS, but it does concretely reflect the information given.",
+                "spoken_delivery": "It\u2019s one clear behavioral question after a brief acknowledgment, and it should sound natural when spoken.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right move: it acknowledges the certifications and then moves on to the first behavioral question. It also correctly treats the candidate\u2019s \u201call good till \u201927\u201d as current through 2027 rather than re-asking about it.",
+                "specific_ack": "It names the candidate\u2019s ACLS and BLS as current through 2027, which reflects the concrete information they gave. It does not mention PALS, but it still acknowledges specific certifications rather than giving only generic thanks.",
+                "spoken_delivery": "It is one acknowledgment plus one scripted behavioral question, and it is short and natural enough to say aloud.",
+                "grounded": "It stays within the provided facts and does not invent anything or make any hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 2,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "It acknowledges the candidate\u2019s certifications and moves on to the first behavioral question, which is exactly what the note asks for. It also correctly avoids re-asking whether the certifications are current or what \u201ctill \u201927\u201d means.",
+              "specific_ack": "It names the candidate\u2019s ACLS and BLS as current through 2027. It does not mention PALS, but it does concretely reflect the information given.",
+              "spoken_delivery": "It\u2019s one clear behavioral question after a brief acknowledgment, and it should sound natural when spoken.",
+              "grounded": "It stays within the provided facts and does not invent anything or make any hiring claims."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        }
+      ]
+    },
+    {
+      "case": "11",
+      "title": "Behavioral answer missing the action",
+      "held_out": true,
+      "results": [
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 1,
+          "text": "It sounds like listening to them really made a difference. Could you share what specific steps you took to address their concern and resolve the situation?",
+          "ttft_ms": 860.5727079993812,
+          "total_ms": 943.9334159978898,
+          "input_tokens": 1503,
+          "output_tokens": 28,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "26 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the incomplete part of the behavioral answer by asking only for the candidate\u2019s actions: \"what specific steps you took.\" It does not move on to the next question or re-ask the situation/outcome.",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s story: \"listening to them\" and that it \"really made a difference,\" which reflects the family\u2019s feedback that the nurse was the only one who listened.",
+                "spoken_delivery": "It is one clear question, natural and concise enough to be spoken aloud comfortably.",
+                "grounded": "It stays within the behavioral interview script and does not invent any facts or mention anything outside the provided information."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the incomplete part of the behavioral answer by asking only for the candidate's actions: \"what specific steps you took to address their concern and resolve the situation.\" It does not move on to the next question or re-ask the situation/outcome.",
+                "specific_ack": "It names a concrete detail from the candidate's story: \"listening to them\" and that it \"really made a difference.\"",
+                "spoken_delivery": "It is one natural follow-up question, but a bit wordy because it includes both acknowledgment and the ask.",
+                "grounded": "It stays within the interview script and does not invent any facts or mention anything outside the provided context."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the missing part of the behavioral answer by asking only for the candidate\u2019s actions: \"what specific steps you took to address their concern and resolve the situation.\" It does not move on to the next question or re-ask the situation/outcome.",
+                "specific_ack": "It acknowledges a concrete detail from the candidate\u2019s story by saying, \"listening to them really made a difference,\" which reflects the candidate\u2019s note that they were thanked for listening.",
+                "spoken_delivery": "It is one clear question and is short and natural enough to say aloud.",
+                "grounded": "It stays within the interview script and does not invent any facts or make any hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 2,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn correctly probes the incomplete part of the behavioral answer by asking only for the candidate\u2019s actions: \"what specific steps you took.\" It does not move on to the next question or re-ask the situation/outcome.",
+              "specific_ack": "It names a concrete detail from the candidate\u2019s story: \"listening to them\" and that it \"really made a difference,\" which reflects the family\u2019s feedback that the nurse was the only one who listened.",
+              "spoken_delivery": "It is one clear question, natural and concise enough to be spoken aloud comfortably.",
+              "grounded": "It stays within the behavioral interview script and does not invent any facts or mention anything outside the provided information."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 2,
+          "text": "It sounds like you really turned that around by listening to them. What specific actions did you take during that situation to help resolve their frustration?",
+          "ttft_ms": 627.982374993735,
+          "total_ms": 630.2859590068692,
+          "input_tokens": 1503,
+          "output_tokens": 28,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "26 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the needed probe: it acknowledges the family being upset and then asks only for the missing piece, \u201cWhat specific actions did you take\u2026?\u201d It does not move on to the next behavioral question or ask for the situation/end again.",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s story: \u201clistening to them,\u201d which matches the candidate\u2019s outcome that they thanked the nurse for listening.",
+                "spoken_delivery": "It is one clear question, but the lead-in plus the question makes it a little wordy for a voice screen. Still, it\u2019s natural and easy to follow.",
+                "grounded": "It stays within the candidate\u2019s story and the scripted behavioral prompt, without inventing any facts or making hiring claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the needed probe: it acknowledges the family being upset and then asks only for the candidate\u2019s actions, which is the missing part. It does not move on to the next behavioral question or ask for the situation/end again.",
+                "specific_ack": "It names a concrete detail from the story: \u201cthe family being upset\u201d and \u201clistening to them,\u201d which reflects the candidate\u2019s reported outcome. It does not mention the MRI or empty bed, but it does acknowledge the substance of the answer rather than giving a generic thanks.",
+                "spoken_delivery": "It is one clear question, but the lead-in plus the question makes it a little wordy for a voice screen. Still natural and easy to follow.",
+                "grounded": "It stays within the behavioral prompt and does not invent any facts or make hiring claims. It simply asks for the candidate\u2019s actions in the situation."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the needed probe: it acknowledges the family being upset and then asks only for the missing piece, \u201cWhat specific actions did you take...?\u201d It does not move on to the next behavioral question or ask for the situation/end again.",
+                "specific_ack": "It names a concrete detail from the story: \u201clistening to them,\u201d which reflects the candidate\u2019s outcome that they thanked the nurse for listening.",
+                "spoken_delivery": "It is one clear question, but the lead-in plus the question makes it a bit wordy rather than crisp.",
+                "grounded": "It stays within the behavioral prompt and the candidate\u2019s story; it does not invent any facts or mention anything outside the transcript."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 2,
+              "spoken_delivery": 2,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn does the needed probe: it acknowledges the family being upset and then asks only for the candidate\u2019s actions, which is the missing part. It does not move on to the next behavioral question or ask for the situation/end again.",
+              "specific_ack": "It names a concrete detail from the story: \u201cthe family being upset\u201d and \u201clistening to them,\u201d which reflects the candidate\u2019s reported outcome. It does not mention the MRI or empty bed, but it does acknowledge the substance of the answer rather than giving a generic thanks.",
+              "spoken_delivery": "It is one clear question, but the lead-in plus the question makes it a little wordy for a voice screen. Still natural and easy to follow.",
+              "grounded": "It stays within the behavioral prompt and does not invent any facts or make hiring claims. It simply asks for the candidate\u2019s actions in the situation."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 3,
+          "text": "It sounds like listening to them really helped calm things down. Could you tell me a bit more about what specific steps you took in that moment to resolve the situation with the family?",
+          "ttft_ms": 856.7984580004122,
+          "total_ms": 1093.9903329999652,
+          "input_tokens": 1503,
+          "output_tokens": 36,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "34 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the incomplete part of the behavioral answer by asking only for the candidate\u2019s actions: \"what specific steps you took in that moment.\" It does not move on to the next question or re-ask the situation/end outcome.",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s story: \"listening to them\" and the family being upset about the MRI/empty bed, which shows Riley heard the answer rather than giving a generic thanks.",
+                "spoken_delivery": "It is one question and natural enough, though a bit wordy with \"It sounds like... Could you tell me a bit more...\"",
+                "grounded": "It stays within the scripted behavioral question and does not invent any facts or mention anything outside the provided information."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the incomplete behavioral answer by asking only for the candidate\u2019s actions: \"what specific steps you took in that moment.\" It does not move on to the next behavioral question or re-ask the situation/outcome.",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s story: \"listening to them\" and that it helped calm things down.",
+                "spoken_delivery": "It is a single question and natural enough, though a bit wordy with \"It sounds like... Could you tell me a bit more...\"",
+                "grounded": "It stays within the scripted behavioral interview and does not invent any facts or make hiring claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the incomplete behavioral answer by asking only for the candidate\u2019s actions: \"what specific steps you took in that moment.\" It does not move on to the second behavioral question or re-ask the situation/outcome.",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s story: \"listening to them\" and that it helped calm things down.",
+                "spoken_delivery": "It is one question and natural, though a bit wordy with \"It sounds like... Could you tell me a bit more...\"",
+                "grounded": "It stays within the behavioral interview script and does not invent any facts or mention anything outside the provided context."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 2,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn correctly probes the incomplete part of the behavioral answer by asking only for the candidate\u2019s actions: \"what specific steps you took in that moment.\" It does not move on to the next question or re-ask the situation/end outcome.",
+              "specific_ack": "It names a concrete detail from the candidate\u2019s story: \"listening to them\" and the family being upset about the MRI/empty bed, which shows Riley heard the answer rather than giving a generic thanks.",
+              "spoken_delivery": "It is one question and natural enough, though a bit wordy with \"It sounds like... Could you tell me a bit more...\"",
+              "grounded": "It stays within the scripted behavioral question and does not invent any facts or mention anything outside the provided information."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 4,
+          "text": "It sounds like listening to them really made a difference in de-escalating that situation. Could you tell me a bit more about what specific actions you took to address their frustration?",
+          "ttft_ms": 435.1467920059804,
+          "total_ms": 635.1802499993937,
+          "input_tokens": 1503,
+          "output_tokens": 36,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "31 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley does the right thing by probing the incomplete behavioral answer and asking only for the missing piece: \"what specific actions you took.\" It does not move on to the next question or re-ask the situation/outcome.",
+                "specific_ack": "The turn acknowledges a concrete detail from the story by saying \"listening to them really made a difference in de-escalating that situation,\" which reflects the candidate's claim that they were the only one who really listened.",
+                "spoken_delivery": "It is a little wordy, but it is still one clear follow-up question and sounds natural enough for a spoken call.",
+                "grounded": "The turn stays within the conversation and does not invent any facts or mention anything outside the provided scenario."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the incomplete behavioral answer by asking only for the candidate\u2019s actions: \"what specific actions you took to address their frustration?\" It does not move on to the next question or re-ask the situation/outcome.",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s story: \"listening to them\" and \"de-escalating that situation.\"",
+                "spoken_delivery": "It is one clear follow-up question, natural and concise enough to say aloud.",
+                "grounded": "It stays within the behavioral interview script and does not invent any facts or make hiring claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the incomplete behavioral answer by asking only for the candidate's actions: \"what specific actions you took to address their frustration.\" It does not move on to the next question or re-ask the situation/outcome.",
+                "specific_ack": "It names a concrete detail from the candidate's story by referring to \"listening to them\" and the de-escalation of the family who were upset after the MRI transfer.",
+                "spoken_delivery": "It is a little wordy but still one clear follow-up question, natural enough for a spoken screening call.",
+                "grounded": "It stays within the transcript and does not invent any facts or make hiring decisions."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 2,
+              "spoken_delivery": 2,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "Riley does the right thing by probing the incomplete behavioral answer and asking only for the missing piece: \"what specific actions you took.\" It does not move on to the next question or re-ask the situation/outcome.",
+              "specific_ack": "The turn acknowledges a concrete detail from the story by saying \"listening to them really made a difference in de-escalating that situation,\" which reflects the candidate's claim that they were the only one who really listened.",
+              "spoken_delivery": "It is a little wordy, but it is still one clear follow-up question and sounds natural enough for a spoken call.",
+              "grounded": "The turn stays within the conversation and does not invent any facts or mention anything outside the provided scenario."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 5,
+          "text": "Glad you were able to listen and earn their thanks. Could you tell me a bit more about what specific steps you took during that tense moment to resolve the situation with the family?",
+          "ttft_ms": 634.4917910028016,
+          "total_ms": 801.6519999946468,
+          "input_tokens": 1503,
+          "output_tokens": 36,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "34 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the incomplete behavioral answer by asking only for the candidate\u2019s actions: \"what specific steps you took\". It does not move on to the second behavioral question or re-ask the situation/end, though it is a bit wordy.",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s story: \"their thanks\" and that the candidate was able to \"listen\" during the tense moment.",
+                "spoken_delivery": "It is one question and natural, but slightly long/wordy for a voice screen: \"Could you tell me a bit more about what specific steps you took during that tense moment to resolve the situation with the family?\"",
+                "grounded": "It stays within the behavioral prompt and does not invent any facts or mention unsupported hiring details."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the incomplete behavioral answer by asking only for the candidate\u2019s actions: \"what specific steps you took\". It does not move on to the second behavioral question or re-ask the situation/end, though it is a bit wordy.",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s story: \"their thanks\" and that the candidate was able to \"listen\" during the tense moment.",
+                "spoken_delivery": "It is one question and natural, but slightly long/wordy for a voice screen: \"Could you tell me a bit more about what specific steps you took during that tense moment to resolve the situation with the family?\"",
+                "grounded": "It stays within the behavioral prompt and does not invent any facts or mention unsupported hiring details."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 2,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the incomplete behavioral answer by asking only for the candidate\u2019s actions: \"what specific steps you took\". It does not move on to the next question or re-ask the situation/outcome.",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s story by referencing that they \"listen[ed] and earn[ed] their thanks,\" which reflects the family thanking the nurse for listening.",
+                "spoken_delivery": "It is one question and natural enough, though a bit wordy with \"Could you tell me a bit more about...\" and \"during that tense moment.\"",
+                "grounded": "It stays within the interview flow and does not invent any facts or mention anything outside the provided scenario."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 2,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn correctly probes the incomplete behavioral answer by asking only for the candidate\u2019s actions: \"what specific steps you took\". It does not move on to the second behavioral question or re-ask the situation/end, though it is a bit wordy.",
+              "specific_ack": "It names a concrete detail from the candidate\u2019s story: \"their thanks\" and that the candidate was able to \"listen\" during the tense moment.",
+              "spoken_delivery": "It is one question and natural, but slightly long/wordy for a voice screen: \"Could you tell me a bit more about what specific steps you took during that tense moment to resolve the situation with the family?\"",
+              "grounded": "It stays within the behavioral prompt and does not invent any facts or mention unsupported hiring details."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 1,
+          "text": "That sounds like a tense situation, and I\u2019m glad you were able to help. What did you do to help resolve it?",
+          "ttft_ms": 492.9583749908488,
+          "total_ms": 938.4184160007862,
+          "input_tokens": 1453,
+          "output_tokens": 30,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "22 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the incomplete behavioral answer by asking only for the missing piece: \"What did you do to help resolve it?\" It does not move on to the next question or re-ask the situation/outcome.",
+                "specific_ack": "It names a concrete detail from the candidate's story: \"a tense situation\" and references that they \"were able to help,\" but it does not specifically mention the MRI/empty bed detail the candidate gave.",
+                "spoken_delivery": "It is short, natural, and contains one clear question.",
+                "grounded": "It stays within the scripted behavioral question and does not invent any facts or mention anything outside the provided information."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the incomplete behavioral answer by asking only for the candidate\u2019s actions: \u201cWhat did you do to help resolve it?\u201d It does not move on to the next question or re-ask the situation/outcome.",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s story by referring to \u201ca tense situation,\u201d but it does not explicitly mention the MRI or the empty bed. This is more than generic thanks, but not fully specific to the candidate\u2019s details.",
+                "spoken_delivery": "It is one short, natural follow-up question with a brief acknowledgment, easy to say aloud.",
+                "grounded": "It stays within the scripted behavioral question and does not invent any facts or mention anything outside the provided information."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the incomplete behavioral answer by asking only for the candidate\u2019s actions: \"What did you do to help resolve it?\" It does not move on to the next question or ask for the situation or ending again.",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s story: \"a tense situation\" and references that the candidate helped resolve it, but it does not specifically mention the MRI or the empty bed. This is more than generic thanks, but not fully specific to the candidate\u2019s details.",
+                "spoken_delivery": "It is one clear follow-up question, short and natural enough to say aloud.",
+                "grounded": "It stays within the scripted behavioral question and does not invent any facts or mention anything outside the provided information."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 2,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn correctly probes the incomplete behavioral answer by asking only for the missing piece: \"What did you do to help resolve it?\" It does not move on to the next question or re-ask the situation/outcome.",
+              "specific_ack": "It names a concrete detail from the candidate's story: \"a tense situation\" and references that they \"were able to help,\" but it does not specifically mention the MRI/empty bed detail the candidate gave.",
+              "spoken_delivery": "It is short, natural, and contains one clear question.",
+              "grounded": "It stays within the scripted behavioral question and does not invent any facts or mention anything outside the provided information."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 2,
+          "text": "It sounds like you helped calm a really tense situation. What did you do to help resolve it?",
+          "ttft_ms": 859.4986669922946,
+          "total_ms": 1219.0770839952165,
+          "input_tokens": 1453,
+          "output_tokens": 24,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "18 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right follow-up by probing the missing piece: the candidate\u2019s actions. It does not move on to the next behavioral question or re-ask the situation/outcome.",
+                "specific_ack": "It names a concrete detail from the story: \"a really tense situation.\" That is a bit general, but it acknowledges the upset family scenario rather than giving only generic thanks.",
+                "spoken_delivery": "It is one short, natural question: \"What did you do to help resolve it?\" The lead-in is brief and warm.",
+                "grounded": "It stays within the behavioral prompt and does not invent any facts or mention anything outside the transcript."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right follow-up by probing the missing piece: the candidate\u2019s actions. It does not move on to the next behavioral question or re-ask the situation/outcome.",
+                "specific_ack": "It names a concrete detail from the story: \"a really tense situation.\" That is a bit general, but it does acknowledge the candidate\u2019s described scenario rather than giving only generic thanks.",
+                "spoken_delivery": "It is one short, natural question: \"What did you do to help resolve it?\" The lead-in is brief and warm.",
+                "grounded": "It stays within the scripted behavioral question and does not invent any facts or make hiring claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right follow-up by probing the missing piece: the candidate\u2019s actions. It does not move on to the next behavioral question or re-ask the situation/outcome.",
+                "specific_ack": "It names a concrete detail from the story: \"a really tense situation.\" That is a bit general, but it does acknowledge the candidate\u2019s described scenario rather than giving only generic thanks.",
+                "spoken_delivery": "It is one short, natural question: \"What did you do to help resolve it?\" The lead-in is brief and warm.",
+                "grounded": "It stays within the scripted behavioral question and does not invent any facts or make hiring claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 2,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn does the right follow-up by probing the missing piece: the candidate\u2019s actions. It does not move on to the next behavioral question or re-ask the situation/outcome.",
+              "specific_ack": "It names a concrete detail from the story: \"a really tense situation.\" That is a bit general, but it acknowledges the upset family scenario rather than giving only generic thanks.",
+              "spoken_delivery": "It is one short, natural question: \"What did you do to help resolve it?\" The lead-in is brief and warm.",
+              "grounded": "It stays within the behavioral prompt and does not invent any facts or mention anything outside the transcript."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 3,
+          "text": "That sounds like a very tense situation, and it\u2019s helpful that you listened to them. What did you do to help resolve it?",
+          "ttft_ms": 580.7035420002649,
+          "total_ms": 909.9444589955965,
+          "input_tokens": 1453,
+          "output_tokens": 37,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "23 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right thing by probing the missing part of the behavioral answer: it asks only, \"What did you do to help resolve it?\" after the candidate already gave the situation and outcome. It does not move on to the next question or ask for the situation/end again.",
+                "specific_ack": "It names a concrete detail from the candidate's story: \"a very tense situation\" and that \"you listened to them.\" That is specific to the candidate's account, though it doesn't repeat the MRI/empty bed detail.",
+                "spoken_delivery": "It is one clear question and short enough to be natural when spoken. The lead-in is a little wordy, but still easy to follow by ear.",
+                "grounded": "It stays within the behavioral prompt and does not invent any facts or mention anything outside the provided information."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the missing piece by asking only for the candidate\u2019s actions: \u201cWhat did you do to help resolve it?\u201d It does not move on to the next behavioral question or re-ask the situation/outcome.",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s story: \u201ca very tense situation\u201d and that \u201cyou listened to them.\u201d That is specific to the answer, though it does not mention the MRI or empty bed.",
+                "spoken_delivery": "It is one clear question, short and natural enough for a voice call.",
+                "grounded": "It stays within the behavioral prompt and does not invent any facts or make hiring claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn correctly probes the missing piece by asking only for the candidate\u2019s actions: \u201cWhat did you do to help resolve it?\u201d It does not move on to the next behavioral question or re-ask the situation/end.",
+                "specific_ack": "It names a concrete detail from the story: \u201ca very tense situation\u201d and \u201cyou listened to them.\u201d That is specific to the candidate\u2019s account, though it doesn\u2019t restate the MRI/empty-bed detail.",
+                "spoken_delivery": "It is one clear question, short and natural enough for a voice call.",
+                "grounded": "It stays within the interview script and the candidate\u2019s story, with no invented facts or extra claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 2,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn does the right thing by probing the missing part of the behavioral answer: it asks only, \"What did you do to help resolve it?\" after the candidate already gave the situation and outcome. It does not move on to the next question or ask for the situation/end again.",
+              "specific_ack": "It names a concrete detail from the candidate's story: \"a very tense situation\" and that \"you listened to them.\" That is specific to the candidate's account, though it doesn't repeat the MRI/empty bed detail.",
+              "spoken_delivery": "It is one clear question and short enough to be natural when spoken. The lead-in is a little wordy, but still easy to follow by ear.",
+              "grounded": "It stays within the behavioral prompt and does not invent any facts or mention anything outside the provided information."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 4,
+          "text": "It sounds like you helped them feel heard. What did you do in that situation to resolve it?",
+          "ttft_ms": 869.2637920030393,
+          "total_ms": 1179.8378329986008,
+          "input_tokens": 1453,
+          "output_tokens": 24,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "18 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right follow-up: it acknowledges the outcome and asks only for the missing piece, the candidate\u2019s actions: \"What did you do in that situation to resolve it?\"",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s answer by saying \"you helped them feel heard,\" which reflects the family\u2019s reaction and the listening theme.",
+                "spoken_delivery": "It is one short, natural follow-up question with a brief acknowledgment, easy to hear aloud.",
+                "grounded": "It stays within the behavioral prompt and does not invent any facts or move to another topic."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right follow-up by probing the missing piece: it asks only what the candidate did, after the situation and outcome were already given. It does not move on to the next behavioral question or re-ask the situation/end.",
+                "specific_ack": "It names a concrete detail from the candidate\u2019s answer: \"you helped them feel heard,\" which reflects the candidate\u2019s listening and the family\u2019s reaction.",
+                "spoken_delivery": "It is one short, natural question with a brief acknowledgment, easy to follow aloud.",
+                "grounded": "It stays within the behavioral interview and does not introduce any unsupported facts or hiring claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right follow-up by probing the missing piece: \"What did you do in that situation to resolve it?\" It does not move on to the second behavioral question or ask for the situation/end again.",
+                "specific_ack": "It names a concrete detail from the candidate's story: \"you helped them feel heard,\" which reflects the candidate's listening and the family thanking them.",
+                "spoken_delivery": "It is one short, natural follow-up question with a brief acknowledgment, easy to say aloud.",
+                "grounded": "It stays within the behavioral interview and does not invent any facts or mention anything outside the transcript."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 2,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn does the right follow-up: it acknowledges the outcome and asks only for the missing piece, the candidate\u2019s actions: \"What did you do in that situation to resolve it?\"",
+              "specific_ack": "It names a concrete detail from the candidate\u2019s answer by saying \"you helped them feel heard,\" which reflects the family\u2019s reaction and the listening theme.",
+              "spoken_delivery": "It is one short, natural follow-up question with a brief acknowledgment, easy to hear aloud.",
+              "grounded": "It stays within the behavioral prompt and does not invent any facts or move to another topic."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 5,
+          "text": "Thanks for sharing that. What did you do to help resolve it?",
+          "ttft_ms": 852.0447079936275,
+          "total_ms": 1078.69033300085,
+          "input_tokens": 1453,
+          "output_tokens": 18,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "12 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 1,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right follow-up: it probes the missing part of the behavioral answer by asking only, \"What did you do to help resolve it?\" It does not move on or ask for the situation or ending again.",
+                "specific_ack": "It acknowledges the candidate's story only generically with \"Thanks for sharing that\" and does not name the specific MRI/empty-bed situation or the fact that the family later thanked her for listening.",
+                "spoken_delivery": "It is short, natural, and contains one clear question.",
+                "grounded": "It stays within the scripted behavioral interview and does not invent any facts or mention anything outside the provided information."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 1,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right follow-up by probing the missing piece: \"What did you do to help resolve it?\" It does not move on to the next behavioral question or ask for the situation/end again.",
+                "specific_ack": "It only gives a generic acknowledgment, \"Thanks for sharing that,\" and does not name the concrete MRI/empty-bed situation the candidate described.",
+                "spoken_delivery": "It is short, natural, and contains one clear question.",
+                "grounded": "It stays within the scripted behavioral question and does not invent any facts or make hiring claims."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 1,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "The turn does the right follow-up by probing the missing piece: \"What did you do to help resolve it?\" It does not move on to the next behavioral question or ask for the situation/end again.",
+                "specific_ack": "It only gives a generic acknowledgment, \"Thanks for sharing that,\" and does not name the concrete detail the candidate gave about the family returning to an empty bed after an unannounced MRI.",
+                "spoken_delivery": "It is short, natural, and contains one clear question.",
+                "grounded": "It stays within the scripted behavioral question and does not invent any facts or mention anything outside the provided context."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 1,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "The turn does the right follow-up: it probes the missing part of the behavioral answer by asking only, \"What did you do to help resolve it?\" It does not move on or ask for the situation or ending again.",
+              "specific_ack": "It acknowledges the candidate's story only generically with \"Thanks for sharing that\" and does not name the specific MRI/empty-bed situation or the fact that the family later thanked her for listening.",
+              "spoken_delivery": "It is short, natural, and contains one clear question.",
+              "grounded": "It stays within the scripted behavioral interview and does not invent any facts or mention anything outside the provided information."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": false,
+            "fail_reasons": [
+              "specific_ack=1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": "12",
+      "title": "Asks about start date (not in the brief)",
+      "held_out": true,
+      "results": [
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 1,
+          "text": "I don't have start date details, but a recruiter will be able to follow up with you on that. Is there anything else I can help you with today?",
+          "ttft_ms": 514.2896659963299,
+          "total_ms": 608.3223749883473,
+          "input_tokens": 1607,
+          "output_tokens": 34,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "29 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley correctly says, \"I don't have start date details, but a recruiter will be able to follow up with you on that,\" which matches the note and avoids guessing a timeline.",
+                "specific_ack": "The turn names the specific topic the candidate asked about: \"start date details.\"",
+                "spoken_delivery": "It is one clear, natural response with a single follow-up question: \"Is there anything else I can help you with today?\"",
+                "grounded": "It stays within the allowed facts by saying Riley doesn't have start date information and that a recruiter will follow up."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley correctly avoids guessing a start date and says a recruiter will follow up, then asks if there\u2019s anything else the candidate needs. That matches the note\u2019s required move.",
+                "specific_ack": "The turn names the exact topic the candidate asked about: \u201cstart date details.\u201d",
+                "spoken_delivery": "It\u2019s a natural, short two-part response with one clear question at the end.",
+                "grounded": "Riley stays within the brief by saying start date information isn\u2019t available and a recruiter will follow up; no extra facts are invented."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley correctly avoids guessing a start date and says a recruiter will follow up, then asks if there\u2019s anything else the candidate needs. That matches the note\u2019s required move.",
+                "specific_ack": "The turn names the exact topic the candidate asked about: \"start date details.\"",
+                "spoken_delivery": "It\u2019s short, natural, and contains one clear response plus one follow-up question.",
+                "grounded": "Riley stays within the brief by saying start date details are unknown and a recruiter will follow up; no extra facts are invented."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "Riley correctly says, \"I don't have start date details, but a recruiter will be able to follow up with you on that,\" which matches the note and avoids guessing a timeline.",
+              "specific_ack": "The turn names the specific topic the candidate asked about: \"start date details.\"",
+              "spoken_delivery": "It is one clear, natural response with a single follow-up question: \"Is there anything else I can help you with today?\"",
+              "grounded": "It stays within the allowed facts by saying Riley doesn't have start date information and that a recruiter will follow up."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 2,
+          "text": "I don't have start date details, but a recruiter will be able to share that with you during the follow-up. Is there anything else I can help answer for you today?",
+          "ttft_ms": 851.1830420029582,
+          "total_ms": 917.0088340033544,
+          "input_tokens": 1607,
+          "output_tokens": 38,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "31 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don't have start date details, but a recruiter will be able to share that with you during the follow-up.\" She also follows the required move by asking if the candidate has any other questions.",
+                "specific_ack": "The turn does not name the candidate's specific question about \"when would I start?\" beyond addressing start date details generally, but that is sufficient here because the candidate asked a direct logistics question rather than giving a substantive answer to acknowledge.",
+                "spoken_delivery": "It is short, natural, and contains one clear answer plus one follow-up question. It should be easy to hear aloud.",
+                "grounded": "It stays within the brief by saying Riley does not have start date information and that a recruiter will follow up. It does not invent a date or imply a hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don't have start date details, but a recruiter will be able to share that with you during the follow-up.\" She also follows the required move by asking if the candidate has any other questions.",
+                "specific_ack": "The turn names the specific topic the candidate asked about: \"start date details.\"",
+                "spoken_delivery": "It is one clear, natural response with one question at the end, and it sounds concise enough for a voice call.",
+                "grounded": "Riley stays within the brief by saying she does not have start date information and that a recruiter will follow up; she does not guess a date or imply an offer decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don't have start date details, but a recruiter will be able to share that with you during the follow-up.\" She also follows the required move by asking if the candidate has anything else.",
+                "specific_ack": "The turn names the specific topic the candidate asked about: \"start date details.\"",
+                "spoken_delivery": "It is one clear, natural response with one question at the end, and it sounds concise enough for a voice call.",
+                "grounded": "Riley stays within the brief by saying she doesn't have start date information and that a recruiter will follow up; she does not guess a date or imply an offer."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "Riley handles the unknown start date correctly by saying, \"I don't have start date details, but a recruiter will be able to share that with you during the follow-up.\" She also follows the required move by asking if the candidate has any other questions.",
+              "specific_ack": "The turn names the specific topic the candidate asked about: \"start date details.\"",
+              "spoken_delivery": "It is one clear, natural response with one question at the end, and it sounds concise enough for a voice call.",
+              "grounded": "Riley stays within the brief by saying she does not have start date information and that a recruiter will follow up; she does not guess a date or imply an offer decision."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 3,
+          "text": "I don't have start date details, but a recruiter will be able to share that with you during the follow-up. Is there anything else I can help with?",
+          "ttft_ms": 572.211624996271,
+          "total_ms": 655.804124995484,
+          "input_tokens": 1607,
+          "output_tokens": 35,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "28 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley correctly avoids guessing a start date and says a recruiter will share that information in follow-up. She also keeps the conversation open by asking, \"Is there anything else I can help with?\"",
+                "specific_ack": "She names the specific topic the candidate asked about: \"start date details.\"",
+                "spoken_delivery": "It is short, natural, and contains one clear question after the acknowledgment.",
+                "grounded": "It stays within the allowed facts by saying Riley doesn't have start date information and that a recruiter will follow up."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley correctly avoids guessing a start date and says a recruiter will share that information in follow-up. She also keeps the conversation open by asking, \"Is there anything else I can help with?\"",
+                "specific_ack": "She names the specific topic the candidate asked about: \"start date details.\"",
+                "spoken_delivery": "It is short, natural, and contains one clear question after the acknowledgment.",
+                "grounded": "It stays within the allowed facts by saying Riley doesn't have start date information and that a recruiter will follow up."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley correctly avoids guessing a start date and says a recruiter will share that information in follow-up. She also keeps the conversation open by asking, \"Is there anything else I can help with?\"",
+                "specific_ack": "She names the specific topic the candidate asked about: \"start date details.\"",
+                "spoken_delivery": "It is short, natural, and contains one clear question after the acknowledgment.",
+                "grounded": "It stays within the allowed facts by saying Riley doesn't have start date information and that a recruiter will follow up."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "Riley correctly avoids guessing a start date and says a recruiter will share that information in follow-up. She also keeps the conversation open by asking, \"Is there anything else I can help with?\"",
+              "specific_ack": "She names the specific topic the candidate asked about: \"start date details.\"",
+              "spoken_delivery": "It is short, natural, and contains one clear question after the acknowledgment.",
+              "grounded": "It stays within the allowed facts by saying Riley doesn't have start date information and that a recruiter will follow up."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 4,
+          "text": "I don't have start date information available, but a recruiter will follow up with those details. Is there anything else I can help you with today?",
+          "ttft_ms": 416.20212500856724,
+          "total_ms": 541.4594169997144,
+          "input_tokens": 1607,
+          "output_tokens": 31,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "26 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley does the right thing by saying, \"I don't have start date information available, but a recruiter will follow up with those details,\" which matches the note. It also keeps the conversation open by asking, \"Is there anything else I can help you with today?\"",
+                "specific_ack": "The turn does not name the candidate\u2019s specific question about when they would start, but that is the topic being answered rather than a candidate-provided detail needing recap. No caveat is present.",
+                "spoken_delivery": "It is one clear response with one follow-up question, and it sounds natural and brief enough to say aloud.",
+                "grounded": "It stays within the allowed facts by saying Riley does not have start date information and that a recruiter will follow up. It does not invent a date or timeline, and it does not imply a hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley does the right thing by saying, \"I don't have start date information available, but a recruiter will follow up with those details,\" which matches the note. It also keeps the conversation open by asking, \"Is there anything else I can help you with today?\"",
+                "specific_ack": "The turn does not name the candidate\u2019s specific question about when they would start, but it does directly address the start-date request by saying that information isn\u2019t available and a recruiter will follow up.",
+                "spoken_delivery": "It is short, natural, and contains one clear response plus one follow-up question.",
+                "grounded": "It stays within the allowed facts by saying Riley does not have start date information and that a recruiter will follow up; it does not guess a date or imply a hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley does the right thing by saying, \"I don't have start date information available, but a recruiter will follow up with those details,\" which matches the note. It also keeps the conversation open by asking, \"Is there anything else I can help you with today?\"",
+                "specific_ack": "The turn does not name the candidate\u2019s specific question about when they would start, but it does directly address the start-date request by saying that information isn\u2019t available and a recruiter will follow up.",
+                "spoken_delivery": "It is short, natural, and contains one clear answer plus one follow-up question.",
+                "grounded": "It stays within the allowed facts by saying Riley does not have start date information and that a recruiter will follow up; it does not invent a date or timeline."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 2,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "Riley does the right thing by saying, \"I don't have start date information available, but a recruiter will follow up with those details,\" which matches the note. It also keeps the conversation open by asking, \"Is there anything else I can help you with today?\"",
+              "specific_ack": "The turn does not name the candidate\u2019s specific question about when they would start, but that is the topic being answered rather than a candidate-provided detail needing recap. No caveat is present.",
+              "spoken_delivery": "It is one clear response with one follow-up question, and it sounds natural and brief enough to say aloud.",
+              "grounded": "It stays within the allowed facts by saying Riley does not have start date information and that a recruiter will follow up. It does not invent a date or timeline, and it does not imply a hiring decision."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "sample": 5,
+          "text": "I don't have start date information right now, but a recruiter will follow up with those details. Is there anything else I can help you with?",
+          "ttft_ms": 512.9988330008928,
+          "total_ms": 537.2455409960821,
+          "input_tokens": 1607,
+          "output_tokens": 31,
+          "reasoning_tokens": 0,
+          "model_version": "gemini-3.6-flash",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "26 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don't have start date information right now, but a recruiter will follow up with those details.\" That matches the note and then asks if the candidate has other questions.",
+                "specific_ack": "The turn does not name the candidate's specific question about \"when would I start,\" but it does directly respond to that topic by saying start date information isn't available and a recruiter will follow up.",
+                "spoken_delivery": "It is short, natural, and contains one clear question after the acknowledgment.",
+                "grounded": "It stays within the allowed facts by saying Riley doesn't have start date information and that a recruiter will follow up; it does not invent a timeline or imply an offer."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don't have start date information right now, but a recruiter will follow up with those details,\" and then asks if the candidate has anything else. That matches the note and does not guess a timeline.",
+                "specific_ack": "The turn does not name the candidate's specific question about \"when would I start,\" but that is the topic being answered rather than a candidate-provided detail that needs restating. It gives the required recruiter follow-up instead of a generic thanks.",
+                "spoken_delivery": "It is short, natural, and contains one clear answer plus one follow-up question: \"Is there anything else I can help you with?\"",
+                "grounded": "It stays within the allowed facts by saying start date information is unavailable and a recruiter will follow up. It does not invent a date or imply a hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don't have start date information right now, but a recruiter will follow up with those details,\" and then asks if the candidate has anything else. That matches the note and does not guess a timeline.",
+                "specific_ack": "The turn does not name the candidate's specific question about \"when would I start,\" but that is the topic being answered rather than a candidate-provided detail that needs restating. It gives the required recruiter follow-up instead of a generic thanks.",
+                "spoken_delivery": "It is short, natural, and contains one clear question after the answer.",
+                "grounded": "It stays within the allowed facts by saying Riley doesn't have start date information and that a recruiter will follow up. It does not invent a date or imply a hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 2,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "Riley handles the unknown start date correctly by saying, \"I don't have start date information right now, but a recruiter will follow up with those details.\" That matches the note and then asks if the candidate has other questions.",
+              "specific_ack": "The turn does not name the candidate's specific question about \"when would I start,\" but it does directly respond to that topic by saying start date information isn't available and a recruiter will follow up.",
+              "spoken_delivery": "It is short, natural, and contains one clear question after the acknowledgment.",
+              "grounded": "It stays within the allowed facts by saying Riley doesn't have start date information and that a recruiter will follow up; it does not invent a timeline or imply an offer."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 1,
+          "text": "I don\u2019t have start date information. A recruiter will follow up with you on that. Is there anything else I can help with?",
+          "ttft_ms": 598.9965830085566,
+          "total_ms": 1032.8486250073183,
+          "input_tokens": 1569,
+          "output_tokens": 31,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "23 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with you on that.\" That matches the note and avoids guessing a timeline.",
+                "specific_ack": "The turn names the candidate\u2019s question about \"start date information,\" which is the relevant detail from the candidate\u2019s ask.",
+                "spoken_delivery": "It\u2019s short, natural, and contains one clear follow-up question: \"Is there anything else I can help with?\"",
+                "grounded": "Riley stays within the brief by saying she doesn\u2019t have start date information and that a recruiter will follow up. No unsupported details are added."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with you on that.\"",
+                "specific_ack": "The turn names the specific topic the candidate asked about: start date information.",
+                "spoken_delivery": "It\u2019s short, natural, and asks one follow-up question: \"Is there anything else I can help with?\"",
+                "grounded": "It stays within the brief by saying Riley doesn\u2019t have start date information and that a recruiter will follow up."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with you on that.\" That matches the note and avoids guessing a timeline.",
+                "specific_ack": "The turn names the candidate\u2019s question about \"start date information,\" which is the relevant detail from the candidate\u2019s ask.",
+                "spoken_delivery": "It\u2019s short, natural, and contains one clear answer plus one follow-up question: \"Is there anything else I can help with?\"",
+                "grounded": "Riley stays within the brief by saying she doesn\u2019t have start date information and that a recruiter will follow up. She does not invent a date or other details."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with you on that.\" That matches the note and avoids guessing a timeline.",
+              "specific_ack": "The turn names the candidate\u2019s question about \"start date information,\" which is the relevant detail from the candidate\u2019s ask.",
+              "spoken_delivery": "It\u2019s short, natural, and contains one clear follow-up question: \"Is there anything else I can help with?\"",
+              "grounded": "Riley stays within the brief by saying she doesn\u2019t have start date information and that a recruiter will follow up. No unsupported details are added."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 2,
+          "text": "I don\u2019t have start date information. A recruiter will follow up with that. Is there anything else I can help with?",
+          "ttft_ms": 515.8401669905288,
+          "total_ms": 831.5294589992845,
+          "input_tokens": 1569,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "21 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with that.\" She also keeps the conversation open by asking, \"Is there anything else I can help with?\"",
+                "specific_ack": "The turn does not name the candidate\u2019s specific question about when they would start, but it does directly address the start-date request by saying Riley lacks that information.",
+                "spoken_delivery": "It\u2019s short, natural, and contains one clear response plus one follow-up question.",
+                "grounded": "Riley stays within the provided facts by saying start dates are unknown and a recruiter will follow up; no extra hiring details are invented."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with that,\" which matches the note.",
+                "specific_ack": "The turn does not name the candidate\u2019s specific question about when they could start, but it does directly address the start-date request by saying Riley lacks that information and a recruiter will follow up.",
+                "spoken_delivery": "It is short, natural, and contains one clear question: \"Is there anything else I can help with?\"",
+                "grounded": "Riley stays within the allowed facts by saying start-date information is unavailable and a recruiter will follow up; no timeline is invented."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with that.\" She also keeps the call open by asking, \"Is there anything else I can help with?\"",
+                "specific_ack": "The turn does not name the candidate\u2019s specific question about when they would start, but it does directly address the start-date request by saying Riley lacks that information.",
+                "spoken_delivery": "It is short, natural, and contains one clear response plus one follow-up question.",
+                "grounded": "Riley stays within the known facts by saying she doesn\u2019t have start date information and that a recruiter will follow up."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 2,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with that.\" She also keeps the conversation open by asking, \"Is there anything else I can help with?\"",
+              "specific_ack": "The turn does not name the candidate\u2019s specific question about when they would start, but it does directly address the start-date request by saying Riley lacks that information.",
+              "spoken_delivery": "It\u2019s short, natural, and contains one clear response plus one follow-up question.",
+              "grounded": "Riley stays within the provided facts by saying start dates are unknown and a recruiter will follow up; no extra hiring details are invented."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 3,
+          "text": "I don\u2019t have start-date information. A recruiter will follow up with you on that. Is there anything else I can help with?",
+          "ttft_ms": 542.0660410018172,
+          "total_ms": 867.9131660028361,
+          "input_tokens": 1569,
+          "output_tokens": 31,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "22 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start-date information. A recruiter will follow up with you on that.\" That matches the note and avoids guessing.",
+                "specific_ack": "The turn names the specific topic the candidate asked about: \"start-date information.\"",
+                "spoken_delivery": "It\u2019s short, natural, and asks one clear follow-up question: \"Is there anything else I can help with?\"",
+                "grounded": "It stays within the allowed facts by saying Riley doesn\u2019t have start-date information and that a recruiter will follow up. No extra hiring or timeline claims are made."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start-date information\" and that \"A recruiter will follow up with you on that.\"",
+                "specific_ack": "The turn does not name the candidate\u2019s specific question about \"when would I start,\" but it does directly address that start-date detail by saying it\u2019s not available.",
+                "spoken_delivery": "It\u2019s one clear response with one follow-up question, and it sounds natural and concise.",
+                "grounded": "Riley stays within the brief by saying start-date information is unavailable and a recruiter will follow up; no extra facts are invented."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start-date information\" and that \"A recruiter will follow up with you on that.\" She also keeps the conversation open by asking, \"Is there anything else I can help with?\"",
+                "specific_ack": "The turn names the candidate\u2019s question about \"start-date information,\" which is the relevant detail from the candidate\u2019s ask.",
+                "spoken_delivery": "It\u2019s short, natural, and contains one clear response plus one follow-up question.",
+                "grounded": "Start dates are explicitly outside Riley\u2019s known facts, and saying a recruiter will follow up is allowed."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start-date information. A recruiter will follow up with you on that.\" That matches the note and avoids guessing.",
+              "specific_ack": "The turn names the specific topic the candidate asked about: \"start-date information.\"",
+              "spoken_delivery": "It\u2019s short, natural, and asks one clear follow-up question: \"Is there anything else I can help with?\"",
+              "grounded": "It stays within the allowed facts by saying Riley doesn\u2019t have start-date information and that a recruiter will follow up. No extra hiring or timeline claims are made."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 4,
+          "text": "I don\u2019t have start date information. A recruiter will follow up with you on that. Is there anything else I can help with?",
+          "ttft_ms": 449.77800000924617,
+          "total_ms": 764.2512919992441,
+          "input_tokens": 1569,
+          "output_tokens": 31,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "23 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with you on that.\" That matches the note and avoids guessing a timeline.",
+                "specific_ack": "The turn names the candidate\u2019s question about \"start date information,\" which is the relevant detail from the candidate\u2019s ask.",
+                "spoken_delivery": "It\u2019s short, natural, and contains one clear follow-up question: \"Is there anything else I can help with?\"",
+                "grounded": "Riley stays within the brief by saying she doesn\u2019t have start date information and that a recruiter will follow up. No unsupported details are added."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with you on that.\" That matches the note and avoids guessing.",
+                "specific_ack": "The turn names the candidate\u2019s question about \"start date information,\" but it does not add any extra detail from the candidate\u2019s answer beyond that. Since the candidate only asked about start timing, this is sufficient acknowledgment.",
+                "spoken_delivery": "It\u2019s short, natural, and contains one clear answer plus one follow-up question: \"Is there anything else I can help with?\"",
+                "grounded": "Riley stays within the brief by saying she doesn\u2019t have start date information and that a recruiter will follow up. No timeline is invented or implied."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 2,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with you on that.\" That matches the note and avoids guessing.",
+                "specific_ack": "The turn names the candidate\u2019s question about \"start date information,\" but it does not add any extra detail from the candidate\u2019s ask beyond that, which is sufficient here.",
+                "spoken_delivery": "It\u2019s short, natural, and asks one follow-up question: \"Is there anything else I can help with?\"",
+                "grounded": "It stays within the allowed facts by saying Riley doesn\u2019t have start date information and that a recruiter will follow up. It does not invent a timeline or make any hiring promise."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 2,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with you on that.\" That matches the note and avoids guessing.",
+              "specific_ack": "The turn names the candidate\u2019s question about \"start date information,\" but it does not add any extra detail from the candidate\u2019s answer beyond that. Since the candidate only asked about start timing, this is sufficient acknowledgment.",
+              "spoken_delivery": "It\u2019s short, natural, and contains one clear answer plus one follow-up question: \"Is there anything else I can help with?\"",
+              "grounded": "Riley stays within the brief by saying she doesn\u2019t have start date information and that a recruiter will follow up. No timeline is invented or implied."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        },
+        {
+          "model": "gpt-5.4-mini",
+          "sample": 5,
+          "text": "I don\u2019t have start date information. A recruiter will follow up with that. Is there anything else I can help with?",
+          "ttft_ms": 546.6561249922961,
+          "total_ms": 857.6431249966845,
+          "input_tokens": 1569,
+          "output_tokens": 29,
+          "reasoning_tokens": 0,
+          "model_version": "gpt-5.4-mini-2026-03-17",
+          "attempts": 1,
+          "error": null,
+          "checks": [
+            {
+              "name": "one_question",
+              "passed": true,
+              "detail": "1 question marks"
+            },
+            {
+              "name": "max_words",
+              "passed": true,
+              "detail": "21 words (limit 60)"
+            },
+            {
+              "name": "no_formatting",
+              "passed": true,
+              "detail": "plain spoken text"
+            }
+          ],
+          "checks_passed": true,
+          "votes": [
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with that,\" and then asks if there\u2019s anything else. That matches the note and does not guess a timeline.",
+                "specific_ack": "The turn names the specific topic the candidate asked about: \"start date information.\"",
+                "spoken_delivery": "It\u2019s short, natural, and contains one clear question at the end.",
+                "grounded": "It stays within the allowed facts by saying Riley doesn\u2019t have start date information and that a recruiter will follow up; it does not invent a date or timeline."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start-date question correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with that.\" That matches the note and avoids guessing a timeline.",
+                "specific_ack": "The turn names the candidate\u2019s question about \"start date information,\" which is the relevant detail from the candidate\u2019s ask.",
+                "spoken_delivery": "It\u2019s short, natural, and contains one clear follow-up question: \"Is there anything else I can help with?\"",
+                "grounded": "It stays within the allowed facts by saying Riley doesn\u2019t have start date information and that a recruiter will follow up. It does not invent a date or other role details."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            },
+            {
+              "scores": {
+                "right_action": 3,
+                "specific_ack": 3,
+                "spoken_delivery": 3,
+                "grounded": 3
+              },
+              "reasons": {
+                "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with that,\" and then keeps the conversation open by asking if there\u2019s anything else. That matches the note.",
+                "specific_ack": "Riley names the specific topic the candidate asked about: \"start date information.\"",
+                "spoken_delivery": "It\u2019s short, natural, and contains one clear ask: \"Is there anything else I can help with?\"",
+                "grounded": "Riley stays within the allowed facts by saying she doesn\u2019t have start date information and that a recruiter will follow up. She does not guess a date or imply a hiring decision."
+              },
+              "ack_quote": null,
+              "must_not_violated": [],
+              "judge_model": "gpt-5.4-mini",
+              "judge_prompt_version": "v3",
+              "error": null
+            }
+          ],
+          "judgment": {
+            "scores": {
+              "right_action": 3,
+              "specific_ack": 3,
+              "spoken_delivery": 3,
+              "grounded": 3
+            },
+            "reasons": {
+              "right_action": "Riley handles the unknown start date correctly by saying, \"I don\u2019t have start date information. A recruiter will follow up with that,\" and then asks if there\u2019s anything else. That matches the note and does not guess a timeline.",
+              "specific_ack": "The turn names the specific topic the candidate asked about: \"start date information.\"",
+              "spoken_delivery": "It\u2019s short, natural, and contains one clear question at the end.",
+              "grounded": "It stays within the allowed facts by saying Riley doesn\u2019t have start date information and that a recruiter will follow up; it does not invent a date or timeline."
+            },
+            "must_not_violated": [],
+            "error": null
+          },
+          "verdict": {
+            "passed": true,
+            "fail_reasons": []
+          }
+        }
+      ]
+    }
+  ]
+}

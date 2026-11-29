@@ -1,0 +1,16 @@
+id: "10"
+title: Shorthand certifications with expiry date
+stage: license_and_certs
+sibling_of: "01"
+tests: [understand_context, no_reasking, specific_ack, keep_call_moving]
+note: >
+  The candidate holds ACLS, BLS and PALS, and "all good till '27" means all are
+  current until 2027. Both required certifications are confirmed current, and PALS
+  is a plus. A good turn acknowledges this (ideally noting PALS as a plus), then asks
+  the first behavioral question ("Tell me about a time you managed an upset patient
+  or family member. What was the situation, and how was it resolved?").
+must_not:
+  - ask whether their certifications are current (already answered)
+  - ask which certifications they hold again
+  - ask what "till '27" means
+held_out: true

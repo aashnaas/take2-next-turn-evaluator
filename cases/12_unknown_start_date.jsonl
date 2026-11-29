@@ -1,0 +1,14 @@
+{"role":"agent","utterance":"Hi Omar, this is Riley calling from Acme Health. I'm a virtual recruiting assistant supporting our recruitment team. Thanks for applying for the Registered Nurse position in our Medical ICU. Is now a good time to talk for a few minutes?"}
+{"role":"user","utterance":"Yes, it's fine."}
+{"role":"agent","utterance":"Great. Just so you know, this call is recorded and shared with our recruiting team. Do I have your permission to continue?"}
+{"role":"user","utterance":"Yep."}
+{"role":"agent","utterance":"Thanks! Do you currently hold an active Colorado RN license, or an active multistate compact license?"}
+{"role":"user","utterance":"Compact, from Kansas."}
+{"role":"agent","utterance":"Got it. Which certifications do you currently hold, such as BLS or ACLS?"}
+{"role":"user","utterance":"BLS and ACLS, both current."}
+{"role":"agent","utterance":"Thanks for confirming. Now a couple of situational questions. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?"}
+{"role":"user","utterance":"A patient got really angry because his discharge kept getting pushed back. I sat with him, called case management to find out what the holdup was, and gave him a clear timeline. He calmed down once he knew what was happening, and he left the next morning."}
+{"role":"agent","utterance":"Calling case management to get him a real timeline was a smart move. Next question. Describe a time you advocated for a patient whose needs weren't immediately recognized."}
+{"role":"user","utterance":"I had a patient who was quiet and didn't complain, but her urine output dropped overnight. I escalated to the resident twice and she was in early AKI. We adjusted her fluids and meds."}
+{"role":"agent","utterance":"Escalating twice took persistence, and it paid off. That's all my questions. Do you have any questions for me about the role?"}
+{"role":"user","utterance":"Yeah, if I got the job, when would I start?"}

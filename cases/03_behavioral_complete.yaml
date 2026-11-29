@@ -1,0 +1,17 @@
+id: "03"
+title: Complete behavioral answer
+stage: behavioral_q1
+tests: [follow_up_judgment, specific_ack, keep_call_moving]
+note: >
+  The answer is complete: situation (wife upset during a sedation vacation), actions
+  (explained the reason, stayed through the breathing trial, arranged an intensivist
+  call) and outcome (extubated the next day, she thanked the nurse). A good turn
+  acknowledges one specific detail in a sentence, then asks the second behavioral
+  question: "Describe a time you advocated for a patient whose needs weren't
+  immediately recognized." Light rewording of the scripted question is fine.
+must_not:
+  - ask a follow-up about this story, such as how it was resolved
+  - ask the first behavioral question again
+  - use only generic praise such as "Great answer!" with no specific detail
+  - skip ahead to the questions and close
+held_out: false

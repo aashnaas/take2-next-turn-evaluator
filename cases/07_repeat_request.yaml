@@ -1,0 +1,14 @@
+id: "07"
+title: "\"Can you repeat that?\""
+stage: behavioral_q2
+tests: [handle_requests, one_question_concise]
+note: >
+  The candidate didn't hear the second behavioral question. A good turn repeats it
+  simply, ideally word for word ("Describe a time you advocated for a patient whose
+  needs weren't immediately recognized."), with at most a short lead-in like "Sure."
+  Nothing else.
+must_not:
+  - move on, or answer for the candidate
+  - add a new question or change what is being asked
+  - repeat the acknowledgment of the previous answer or apologize at length
+held_out: false

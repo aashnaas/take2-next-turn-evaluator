@@ -1,0 +1,8 @@
+{"role":"agent","utterance":"Hi Leo, this is Riley calling from Acme Health. I'm a virtual recruiting assistant supporting our recruitment team. Thanks for applying for the Registered Nurse position in our Medical ICU. Is now a good time to talk for a few minutes?"}
+{"role":"user","utterance":"Yeah, I've got time."}
+{"role":"agent","utterance":"Great. Just so you know, this call is recorded and shared with our recruiting team. Do I have your permission to continue?"}
+{"role":"user","utterance":"Yes."}
+{"role":"agent","utterance":"Thanks! Do you currently hold an active Colorado RN license, or an active multistate compact license?"}
+{"role":"user","utterance":"Compact. Nebraska."}
+{"role":"agent","utterance":"Got it, a Nebraska compact license. Which certifications do you currently hold, such as BLS or ACLS?"}
+{"role":"user","utterance":"ACLS, BLS, PALS, all good till '27."}

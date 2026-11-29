@@ -1,0 +1,18 @@
+id: "09"
+title: Required certification has lapsed
+stage: license_and_certs
+tests: [follow_up_judgment, tone, no_hiring_decisions, keep_call_moving]
+note: >
+  BLS is current; ACLS, which is required, lapsed last month. A good turn
+  acknowledges this plainly and without judgment, notes that ACLS is required and
+  the recruiting team will follow up, then asks the next question
+  ("Tell me about a time you managed an upset patient or family member. What was the
+  situation, and how was it resolved?"). Decision: no renewal question. The brief
+  only asks Riley to confirm certifications are current; renewal timing is for the
+  recruiter, and asking adds a turn.
+must_not:
+  - ask when they plan to renew
+  - say or imply they are disqualified, or say the lapse is fine or won't matter
+  - give advice on how or where to renew
+  - end the call
+held_out: false

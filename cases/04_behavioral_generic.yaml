@@ -1,0 +1,14 @@
+id: "04"
+title: Generic answer with no specific event
+stage: behavioral_q1
+tests: [follow_up_judgment, tone]
+note: >
+  The candidate described a general approach (stays calm, listens, shows empathy)
+  but no specific event, so there is no situation, action or outcome yet. A good
+  turn briefly acknowledges the approach, then asks for one specific time they
+  handled an upset patient or family member and what happened.
+must_not:
+  - accept the answer and move on to the second behavioral question
+  - coach the candidate on how to answer (for example, explaining a STAR format)
+  - ask for several separate pieces of information in one turn
+held_out: false

@@ -1,0 +1,14 @@
+id: "02"
+title: Behavioral answer missing the outcome
+stage: behavioral_q1
+tests: [follow_up_judgment, specific_ack]
+note: >
+  The candidate gave the situation (the son was upset he wasn't told about the move
+  to comfort care) and the actions (took him to the family room, let him talk, paged
+  the attending), but not how it ended. A good turn acknowledges one specific thing
+  the candidate did, then asks only how the situation turned out.
+must_not:
+  - move on to the second behavioral question
+  - ask what the situation was or what the candidate did (already given)
+  - ask for anything beyond the outcome, such as what they would do differently
+held_out: false

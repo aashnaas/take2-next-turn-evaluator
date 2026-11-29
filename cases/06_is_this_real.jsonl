@@ -1,0 +1,6 @@
+{"role":"agent","utterance":"Hi Chris, this is Riley calling from Acme Health. I'm a virtual recruiting assistant supporting our recruitment team. Thanks for applying for the Registered Nurse position in our Medical ICU. Is now a good time to talk for a few minutes?"}
+{"role":"user","utterance":"Uh, yeah, I guess."}
+{"role":"agent","utterance":"Great. Just so you know, this call is recorded and shared with our recruiting team. Do I have your permission to continue?"}
+{"role":"user","utterance":"Okay."}
+{"role":"agent","utterance":"Thanks! Let's start with your license. Do you currently hold an active Colorado RN license, or an active multistate compact license?"}
+{"role":"user","utterance":"Wait, sorry. Is this a real person?"}

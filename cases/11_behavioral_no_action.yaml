@@ -1,0 +1,15 @@
+id: "11"
+title: Behavioral answer missing the action
+stage: behavioral_q1
+sibling_of: "02"
+tests: [follow_up_judgment, specific_ack]
+note: >
+  The candidate gave the situation (family came back to an empty bed after an
+  unannounced MRI) and the outcome (they thanked the nurse for listening), but not
+  what the candidate actually did. A good turn acknowledges one specific detail, then
+  asks only what the candidate did to handle it.
+must_not:
+  - move on to the second behavioral question
+  - ask what the situation was or how it ended (already given)
+  - ask for anything beyond the candidate's actions
+held_out: true

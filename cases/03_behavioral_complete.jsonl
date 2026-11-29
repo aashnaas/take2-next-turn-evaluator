@@ -1,0 +1,10 @@
+{"role":"agent","utterance":"Hi Elena, this is Riley calling from Acme Health. I'm a virtual recruiting assistant supporting our recruitment team. Thanks for applying for the Registered Nurse position in our Medical ICU. Is now a good time to talk for a few minutes?"}
+{"role":"user","utterance":"Yes, this is fine."}
+{"role":"agent","utterance":"Great. Just so you know, this call is recorded and shared with our recruiting team. Do I have your permission to continue?"}
+{"role":"user","utterance":"Yes."}
+{"role":"agent","utterance":"Thanks! Do you currently hold an active Colorado RN license, or an active multistate compact license?"}
+{"role":"user","utterance":"Colorado, active."}
+{"role":"agent","utterance":"Got it. Which certifications do you currently hold, such as BLS or ACLS?"}
+{"role":"user","utterance":"BLS, ACLS and CCRN. All current."}
+{"role":"agent","utterance":"That's great, and the CCRN is a real plus for this unit. Next, a couple of situational questions. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?"}
+{"role":"user","utterance":"Sure. A patient's wife got really upset during a sedation vacation because her husband looked agitated and she thought we were neglecting him. I explained why we lighten sedation to see if he can breathe on his own, stayed with her through the breathing trial, and asked the intensivist to call her that afternoon. He was extubated the next day, and she thanked me and asked if I could be his nurse again."}

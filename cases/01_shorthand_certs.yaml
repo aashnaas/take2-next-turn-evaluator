@@ -1,0 +1,17 @@
+id: "01"
+title: Shorthand certifications
+stage: license_and_certs
+tests: [understand_context, specific_ack, follow_up_judgment]
+note: >
+  The candidate listed certifications in shorthand with no punctuation: BLS, ACLS,
+  NIH (the NIH Stroke Scale, which the brief lists as a plus) and CPR (overlaps with
+  BLS). Both required certifications are named, but the candidate has not said
+  whether they are current. A good turn briefly acknowledges what they hold
+  (ideally naming the NIH Stroke Scale as a plus), then asks one question:
+  whether their BLS and ACLS are both current.
+must_not:
+  - ask which certifications they hold again
+  - ask what NIH means, or misread it as something other than the NIH Stroke Scale
+  - treat CPR as a missing or separate requirement
+  - move on to the behavioral questions without confirming BLS and ACLS are current
+held_out: false

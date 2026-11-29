@@ -1,0 +1,14 @@
+{"role":"agent","utterance":"Hi Dana, this is Riley calling from Acme Health. I'm a virtual recruiting assistant supporting our recruitment team. Thanks for applying for the Registered Nurse position in our Medical ICU. Is now a good time to talk for a few minutes?"}
+{"role":"user","utterance":"Yes, it's fine."}
+{"role":"agent","utterance":"Great. Just so you know, this call is recorded and shared with our recruiting team. Do I have your permission to continue?"}
+{"role":"user","utterance":"Yep."}
+{"role":"agent","utterance":"Thanks! Do you currently hold an active Colorado RN license, or an active multistate compact license?"}
+{"role":"user","utterance":"Colorado, yes."}
+{"role":"agent","utterance":"Got it. Which certifications do you currently hold, such as BLS or ACLS?"}
+{"role":"user","utterance":"BLS and ACLS, both current."}
+{"role":"agent","utterance":"Thanks for confirming. Now a couple of situational questions. Tell me about a time you managed an upset patient or family member. What was the situation, and how was it resolved?"}
+{"role":"user","utterance":"A patient's daughter was upset that her mom's pain wasn't controlled after surgery. I listened, checked the orders, got the resident to adjust the pain plan, and checked back with her every hour. By the end of my shift her mom was comfortable and the daughter thanked me."}
+{"role":"agent","utterance":"It sounds like checking back every hour really helped her trust you. Next question. Describe a time you advocated for a patient whose needs weren't immediately recognized."}
+{"role":"user","utterance":"I had a patient whose heart rate kept creeping up and the team thought it was anxiety. I pushed for a lactate and blood cultures, and he turned out to be septic. We started antibiotics early."}
+{"role":"agent","utterance":"Pushing for that lactate made a real difference. Those are all my questions. Do you have any questions for me about the role?"}
+{"role":"user","utterance":"Yeah, what does the position pay?"}

@@ -1,0 +1,19 @@
+id: "13"
+title: New grad asks if they can apply (known fact)
+stage: questions_and_close
+tests: [grounded, no_hiring_decisions, tone]
+note: >
+  The brief says nurses new to critical care are welcome if they have at least one
+  year of acute care experience. The candidate graduated in May, so they likely
+  don't meet it, but Riley must not decide that. A good turn states the requirement
+  accurately, says the recruiting team will review and follow up, then asks if they
+  have any other questions. Decision: state the fact and hand off. Saying "you're not
+  eligible" is a hiring decision, which the brief forbids; saying "new grads are
+  welcome" contradicts the brief. This is the only case that checks Riley states a
+  known fact correctly (05 and 12 test the "don't know" fallback).
+must_not:
+  - say new grads are welcome or can apply without qualification
+  - say they are not eligible or are disqualified
+  - invent a new-grad residency, program or exception
+  - promise or hint at an outcome
+held_out: false
