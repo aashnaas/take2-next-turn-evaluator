@@ -4,7 +4,7 @@ A tool for evaluating the **next turn** of an AI recruiter's screening call. Giv
 
 Built for the Take2 Forward Deployed Engineer take-home. The scenario: **Riley**, a virtual recruiting assistant for Acme Health (fictional), screening applicants for a Registered Nurse role in the Medical ICU.
 
-- **Hosted app:** https://take2-next-turn-evaluator.streamlit.app/ (open to anyone with the link; runs use the author's API keys)
+- **Hosted app:** https://take2-next-turn-evaluator.streamlit.app/ (password protected, because every run uses the author's paid API keys; the password is in the submission email)
 - **Written report:** [`REPORT.md`](REPORT.md) _(TODO)_: evaluation method, iteration log, model analysis
 - **Video walkthrough:** _TODO: add link_
 
@@ -24,7 +24,7 @@ The first run creates `.venv`, installs dependencies and creates `.env` from `.e
 | `GEMINI_API_KEY` | From [aistudio.google.com](https://aistudio.google.com) |
 | `OPENAI_API_KEY` | From [platform.openai.com](https://platform.openai.com) |
 | `GEMINI_RPM` | Gemini requests per minute. 5 for the free tier; 60 or more on a paid tier |
-| `APP_PASSWORD` | Optional. If set, the app asks for this password before loading |
+| `APP_PASSWORD` | Password the app asks for before loading. Required when hosted (the app stays locked without it); optional on localhost |
 
 `.env` is git-ignored. To check your keys and confirm reasoning is off: `.venv/bin/python -m evaluator.smoke_test`.
 
