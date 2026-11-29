@@ -4,7 +4,7 @@ A tool for evaluating the **next turn** of an AI recruiter's screening call. Giv
 
 Built for the Take2 Forward Deployed Engineer take-home. The scenario: **Riley**, a virtual recruiting assistant for Acme Health (fictional), screening applicants for a Registered Nurse role in the Medical ICU.
 
-- **Hosted app:** _TODO: add the Streamlit Community Cloud URL_ (password protected, because it spends API credit)
+- **Hosted app:** https://take2-next-turn-evaluator.streamlit.app/ (password protected, because every run spends API credit; ask for the password)
 - **Written report:** [`REPORT.md`](REPORT.md) _(TODO)_: evaluation method, iteration log, model analysis
 - **Video walkthrough:** _TODO: add link_
 
