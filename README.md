@@ -13,7 +13,8 @@ Built for the Take2 Forward Deployed Engineer take-home. The scenario: **Riley**
 Requires Python 3.10+.
 
 ```bash
-git clone <repo-url> && cd take2_demo
+git clone <repo-url> && cd take2-next-turn-evaluator
+
 ./run.sh
 ```
 
