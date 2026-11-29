@@ -51,7 +51,16 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# ---------------------------------------------------------------- optional password (for the hosted app)
+# ---------------------------------------------------------------- password (required when hosted)
+# Fail closed: anywhere other than this machine, the app refuses to run without APP_PASSWORD,
+# so a missing or misnamed secret can never leave a public deployment open on our API keys.
+_host = (st.context.headers.get("Host") or "").split(":")[0].lower()
+_is_local = _host in ("", "localhost", "127.0.0.1", "0.0.0.0", "::1", "[::1]")
+if not os.environ.get("APP_PASSWORD") and not _is_local:
+    st.title("Next-Turn Evaluator")
+    st.error("This deployment has no password configured, so it is locked. "
+             "The owner needs to add APP_PASSWORD to the app's secrets.")
+    st.stop()
 if os.environ.get("APP_PASSWORD") and not st.session_state.get("authed"):
     st.title("Next-Turn Evaluator")
     pw = st.text_input("Password", type="password")
